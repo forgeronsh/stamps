@@ -1,0 +1,32 @@
+{
+  "label": "Bank",
+  "family": "Money",
+  "note": "Banque",
+  "first": false,
+  "rows": [
+    "........................",
+    "...........xx...........",
+    ".........xxcpxx.........",
+    "........xcccccpx........",
+    "......xxcccxxccpxx......",
+    ".....xccccxaaxcccpx.....",
+    "...xxcccccxaaxccccpxx...",
+    "..xppppppppxxppppppppx..",
+    "xxxxxxxxxxxxxxxxxxxxxxxx",
+    ".xccccccccccccccccccccx.",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "...TST44TST44TST44TST...",
+    "...TST44TST44TST44TST...",
+    "...TST44TST44TST44TST...",
+    "...TST44TST44TST44TST...",
+    "...TST44TST44TST44TST...",
+    "...TST44TST44TST44TST...",
+    "...TST44TST44TST44TST...",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    ".xccccccccccccccccccccx.",
+    "zzzzzzzzzzzzzzzzzzzzzzzz",
+    "zppppppppppppppppppppppz",
+    "zpwwwwwwwwwwwwwwwwwwwwwz",
+    "zzzzzzzzzzzzzzzzzzzzzzzz"
+  ]
+}

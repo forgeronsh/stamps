@@ -1,0 +1,32 @@
+{
+  "label": "Discount",
+  "family": "Money",
+  "note": "Remise",
+  "first": false,
+  "rows": [
+    "............mmmmmmmmm..D",
+    "............maaaaaaaamD.",
+    "...........maooooooooDm.",
+    "..........maoooooommDoam",
+    ".........maooooooomDmorm",
+    "........maoooooooomWmorm",
+    ".......maooooooooommmorm",
+    "......maoooooooooooooorm",
+    ".....maoccccoooooooooorm",
+    "....maoocrrcoooooooooorm",
+    "...maooocrrcoooooooooorm",
+    "..maooooccccoooooooooorm",
+    ".maoooooooooooccoooooorm",
+    "maoooooooooocccoooooorm.",
+    ".maoooooocccoooooooorm..",
+    "..maooooccooccccooorm...",
+    "...maooooooocrrcoorm....",
+    "....maoooooocrrcorm.....",
+    ".....maoooooccccrm......",
+    "......maooooooorm.......",
+    ".......maooooorm........",
+    "........maooorm.........",
+    ".........marrm..........",
+    "..........mmm..........."
+  ]
+}

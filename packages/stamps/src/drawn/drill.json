@@ -1,0 +1,32 @@
+{
+  "label": "Drill",
+  "family": "Tools",
+  "note": "Perceuse",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    ".........mmmmmmmmmmm....",
+    "........maaaaaaaaaaam...",
+    "........maooooooooorm...",
+    ".....DDDmaomomomooorm...",
+    "..W.WDWWmaomomomooorm...",
+    "TTTTTDWSmaomomomooorm...",
+    ".D.D.DWSmaomomomooorm...",
+    ".....DWSmaomomomooorm...",
+    ".....DDDmaooooooooorm...",
+    "........marrrrrrrrrrm...",
+    ".........mmmmmNNNNNN....",
+    ".............yyNTTTTN...",
+    ".............yyNTDDDN...",
+    ".............yyNTDDDN...",
+    "...............NTDDDN...",
+    "................NTDDTN..",
+    "..............xxxxxxxxx.",
+    ".............xcccccccccx",
+    ".............xcyNNNNyyax",
+    ".............xcyNNNNyyax",
+    ".............xcaaaaaaaax",
+    "..............xxxxxxxxx."
+  ]
+}

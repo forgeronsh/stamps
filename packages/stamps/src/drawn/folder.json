@@ -1,0 +1,32 @@
+{
+  "label": "Folder",
+  "family": "Documents",
+  "note": "Dossier",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "..xxxxxxxx..............",
+    ".xyyTTTTTTTTTTTTTTT.....",
+    ".xyaTWWWWWWWWWWWWWTxx...",
+    ".xyaTW222222222WWWTyyx..",
+    ".xyaTWWWWWWWWWWWWWTaax..",
+    ".xyaTW222222WWWWWWTaax..",
+    ".xyaTWWWWWWWWWWWWWTaax..",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "xccccccccccccccccccccccx",
+    "xcyyyyyyyyyyyyyyyyyyyyax",
+    "xcyyyyyyyyyyyyyyyyyyyyax",
+    "xcyxxxxxxxxyyyyyyyyyyyax",
+    "xcyxccccccxyyyyyyyyyyyax",
+    "xcyxcoooocxyyyyyyyyyyyax",
+    "xcyxccccccxyyyyyyyyyyyax",
+    "xcyxxxxxxxxyyyyyyyyyyyax",
+    "xcyyyyyyyyyyyyyyyyyyyyax",
+    "xcaaaaaaaaaaaaaaaaaaaaax",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "........................",
+    "........................"
+  ]
+}

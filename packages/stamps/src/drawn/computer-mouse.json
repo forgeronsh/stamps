@@ -1,0 +1,32 @@
+{
+  "label": "Computer mouse",
+  "family": "Hardware",
+  "note": "Souris",
+  "first": false,
+  "rows": [
+    "................D.......",
+    "................D.......",
+    "...........DDDDDD.......",
+    "...........D............",
+    "...........D............",
+    ".........DDDDDD.........",
+    "........D22DDWSD........",
+    ".......D222mmWWSD.......",
+    "......D222maamWWSD......",
+    ".....D2222maomWWWSD.....",
+    "....DW2222maomWWWWSD....",
+    "....DW22222mmWWWWWSD....",
+    "....DDDDDDDDDDDDDDDD....",
+    "....DWWWWWWWWWWWWWSD....",
+    "....DWWWWWWWWWWWWWSD....",
+    "....DWWWWWWWWWWWWWSD....",
+    "....DWWWWWWWWWWWWWSD....",
+    "....DWWWWWWWWWWWWWSD....",
+    "....DSWWWWWWWWWWWWSD....",
+    ".....DSWTTTTTTTTWSD.....",
+    "......DSWWWWWWWWSD......",
+    ".......DSWWWWWWSD.......",
+    "........DSSSSSSD........",
+    ".........DDDDDD........."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Growth",
+  "family": "Money",
+  "note": "Croissance",
+  "first": false,
+  "rows": [
+    "...............rrrrrrr..",
+    "................rrrrrr..",
+    ".................rrrrr..",
+    ".................rrrrr..",
+    "................r..rrr..",
+    "...............r....rr..",
+    "..............r......r..",
+    ".............r.....mmmm.",
+    "......rrrrrrr......maam.",
+    ".....rr............maom.",
+    "...rrr.......xxxx..maom.",
+    "..rr.........xccx..maom.",
+    ".rr..........xcyx..maom.",
+    ".......8888..xcyx..maom.",
+    ".......8558..xcyx..maom.",
+    ".......8568..xcyx..maom.",
+    ".4444..8568..xcyx..maom.",
+    ".4114..8568..xcyx..maom.",
+    ".4124..8568..xcyx..maom.",
+    ".4124..8568..xcyx..maom.",
+    ".4124..8568..xcyx..maom.",
+    ".4444..8888..xxxx..mmmm.",
+    "DDDDDDDDDDDDDDDDDDDDDDDD",
+    "DDDDDDDDDDDDDDDDDDDDDDDD"
+  ]
+}

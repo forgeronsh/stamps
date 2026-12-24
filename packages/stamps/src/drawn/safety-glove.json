@@ -1,0 +1,32 @@
+{
+  "label": "Safety glove",
+  "family": "Tools",
+  "note": "Gant",
+  "first": false,
+  "rows": [
+    "........................",
+    ".........x..x...........",
+    "........xyxxyx..........",
+    "........xyyyox.x........",
+    "......x.xyaaayxyx.......",
+    ".....xyxyaaaaayox.......",
+    ".....xyxaaxaaxaox.......",
+    ".....xyxaaxaaxaox.......",
+    ".....xyxaaxaaxaox..xx...",
+    ".....xyxaaxaaxaox.xyyx..",
+    ".....xyxaaxaaxaayxyaox..",
+    ".....xyaaaaaaaaaayaox...",
+    ".....xyWWWWWWWWaaaaox...",
+    ".....xyWSSSSSSWaaaox....",
+    ".....xyWWWWWWWWaaox.....",
+    ".....xyWSSSSWWWaaox.....",
+    ".....xyWWWWWWWWaox......",
+    ".....xyooooooooox.......",
+    ".....444444444444.......",
+    "....42222222222224......",
+    "....4WWWWWWWWWWWW4......",
+    "....42333333333334......",
+    "....42333333333334......",
+    ".....444444444444......."
+  ]
+}

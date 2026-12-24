@@ -1,0 +1,32 @@
+{
+  "label": "Flashlight",
+  "family": "Tools",
+  "note": "Lampe torche",
+  "first": false,
+  "rows": [
+    "...........ccccccccccccc",
+    "...........ccccccccccccc",
+    "...........ccccccccccccc",
+    "...........ccccccccccccc",
+    "..........ccccyyyyyycccc",
+    "..........ccccyyyyyycccc",
+    "..........cccyyyyyyycccc",
+    "........DDccyyyyyyyycccc",
+    "......DDWWDyyyyyyyyycccc",
+    ".......DWSWDyyyyyyyycccc",
+    "........DWSWDyyyyyyycccc",
+    ".......m.DWSWDyyyyyccccc",
+    "......mam.DWSWDyyycccccc",
+    ".....maoam.DWSWDcccccccc",
+    "....maooNNm.DWSWDccc....",
+    "...mamoooNam.DWSWD......",
+    "..maoomooooam.DWSD......",
+    ".maoooomooooam.DD.......",
+    "maoooooomoorm...........",
+    ".maoooooomrm............",
+    "..maooooorm.............",
+    "...maooorm..............",
+    "....marrm...............",
+    ".....mmm................"
+  ]
+}

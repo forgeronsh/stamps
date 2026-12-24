@@ -1,0 +1,32 @@
+{
+  "label": "Tailor",
+  "family": "Trades",
+  "note": "Couture",
+  "first": false,
+  "rows": [
+    "........................",
+    "....zzzzzzzzzzzz........",
+    "...zppppppppppppz.......",
+    "...zpwwwwwwwwwwwz...DD..",
+    "....zzzzzzzzzzzz...DSSD.",
+    ".....kkkkkkkkkk....D..D.",
+    ".....kiiiiiiiik....D..D.",
+    ".....kkkkkkkkkk....DSSD.",
+    ".....kijjjjjjjk.....WD..",
+    ".....kkkkkkkkkjjj...WD..",
+    ".....kijjjjjjjk.jjj.WD..",
+    ".....kkkkkkkkkk...j.WD..",
+    ".....kijjjjjjjk..jj.WD..",
+    ".....kkkkkkkkkk..j..WD..",
+    ".....kijjjjjjjk..j..WD..",
+    ".....kkkkkkkkkk...jjWD..",
+    ".....kijjjjjjjk.....WD..",
+    ".....kkkkkkkkkk.....WD..",
+    ".....kkkkkkkkkk.....WD..",
+    "....zzzzzzzzzzzz....DD..",
+    "...zppppppppppppz...D...",
+    "...zpwwwwwwwwwwwz...D...",
+    "....zzzzzzzzzzzz........",
+    "........................"
+  ]
+}

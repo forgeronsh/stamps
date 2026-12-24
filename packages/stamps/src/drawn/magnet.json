@@ -1,0 +1,32 @@
+{
+  "label": "Magnet",
+  "family": "Tools",
+  "note": "Aimant",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........mmmmmmmm........",
+    "......mmoooooooomm......",
+    ".....moorrrrrrrroom.....",
+    "....moarrrrrrrrrrrom....",
+    "....marrrrrrrrrrrrrm....",
+    "...morrrrmmmmmmorrrom...",
+    "...marrrm......morrrm...",
+    "..morrrrm......morrrom..",
+    "..morrrm........morrrm..",
+    "..morrrm........morrrm..",
+    "..morrrm........morrrm..",
+    "..morrrm........morrrm..",
+    "..morrrm........morrrm..",
+    "2.morrrm..y.....morrrm.2",
+    "..morrrm...y....morrrm..",
+    "..DSSSSD....yy..DSSSSD..",
+    "..DSSSSD...y....DSSSSD..",
+    "2.DSSSSD..y.....DSSSSD.2",
+    "..DSSSSD....y...DSSSSD..",
+    "..DDDDDD........DDDDDD..",
+    "........................",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Traffic cone",
+  "family": "Transport",
+  "note": "Chantier en cours",
+  "first": false,
+  "rows": [
+    "........................",
+    ".........mmmmmm.........",
+    ".........maaaam.........",
+    ".........maoorm.........",
+    ".........maoorm.........",
+    "........maooooam........",
+    "........mWWWWWWm........",
+    "........mWWWWWWm........",
+    "........mWWWWSSm........",
+    ".......maooooooam.......",
+    ".......maoooooorm.......",
+    ".......maoooooorm.......",
+    ".......maoooooorm.......",
+    "......mWWWWWWWWWWm......",
+    "......mWWWWWWWWWWm......",
+    "......mWWWWWWSSSSm......",
+    "......maoooooooorm......",
+    ".....maooooooooooam.....",
+    ".....marrrrrrrrrrrm.....",
+    ".mmmmmmmmmmmmmmmmmmmmmm.",
+    "maaaaaaaaaaaaaaaaaaaaaam",
+    "maoooooooooooooooooooorm",
+    "marrrrrrrrrrrrrrrrrrrrrm",
+    ".mmmmmmmmmmmmmmmmmmmmmm."
+  ]
+}

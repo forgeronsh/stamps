@@ -1,0 +1,32 @@
+{
+  "label": "Electrician",
+  "family": "Trades",
+  "note": "Électricité",
+  "first": false,
+  "rows": [
+    "........................",
+    "..a......xxxxxx......a..",
+    "...a...xxccccccxx...a...",
+    "......xccyyyyooccx......",
+    ".....xcyyyyyyooyycx.....",
+    ".....xcyyyyyoooyyax.....",
+    "....xcyyyyyoooyyyycx....",
+    "....xcyyyyyoooyyyyax....",
+    "aa..xcyyyyooooooyyax..aa",
+    "....xcyyyoooooooyyax....",
+    "....xcyyyyyooooyyyax....",
+    "....xcyyyyyoooyyyyax....",
+    ".....xcyyyyooyyyyax.....",
+    ".....xcyyyyoyyyyyax.....",
+    "......xcyyyyyyyyax......",
+    "..a....xcyyyyyyax....a..",
+    "........xcaaaaax........",
+    "........DDDDDDDD........",
+    "........DWWWWWWD........",
+    "........DDDDDDDD........",
+    "........DWTTTTTD........",
+    "........DDDDDDDD........",
+    "..........NNNN..........",
+    "..........NNNN.........."
+  ]
+}

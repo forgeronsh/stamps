@@ -1,0 +1,32 @@
+{
+  "label": "Car",
+  "family": "Transport",
+  "note": "Voiture",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........mmmmmmmmm.......",
+    "........maaaaaaaam......",
+    ".......ma111oo111am.....",
+    ".......ma111oo1111m.....",
+    "......ma1111oo1111am....",
+    "......ma1111oo11111m....",
+    ".mmmmmmmmmmmmmmmmmmmmmm.",
+    "maaaaaaaaaaaaaaaaaaaaaam",
+    "myyoooooooooooooooooorrm",
+    "myyoooooooommmooooooorrm",
+    "maoooooooooooooooooooorm",
+    "maooNNNNNooooooNNNNNoorm",
+    "mDDDNNSNNDDDDDDNNSNNDDDm",
+    ".mmNNSSSNNmmmmNNSSSNNmm.",
+    "...NNSSSNN....NNSSSNN...",
+    "....NNSNN......NNSNN....",
+    "....NNNNN......NNNNN....",
+    "........................",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Restaurant",
+  "family": "Trades",
+  "note": "Cuisine et salle",
+  "first": false,
+  "rows": [
+    "........................",
+    "..........TTTT..........",
+    "........TTWWWSTT........",
+    "......TTWWWWWWWSTT......",
+    "...TTTWWWWWWWWWWWSTTT...",
+    "..TWWWWWWWWWWWWWWWWWST..",
+    "..TWWWWWWWWWWWWWWWWWST..",
+    "..TWWWWWWWWWWWWWWWWWST..",
+    ".TSWWWWWWWWWWWWWWWWWWST.",
+    "..TWWWWWWWWWWWWWWWWWST..",
+    "..TWWWWWWWWWWWWWWWWWST..",
+    "..TSSWWWWWWWWWWWWWWSST..",
+    "...TTSWWWSWWWWSWWWSTT...",
+    ".....TWWWSWWWWSWWST.....",
+    ".....TWWWSWWWWSWWST.....",
+    ".....TWWWSWWWWSWWST.....",
+    ".....TWWWSWWWWSWWST.....",
+    ".....mmmmmmmmmmmmmm.....",
+    ".....maaaaaaaaaaaam.....",
+    ".....maooooooooooom.....",
+    ".....maooooooooooom.....",
+    ".....maooooooooooom.....",
+    ".....mmmmmmmmmmmmmm.....",
+    "........................"
+  ]
+}

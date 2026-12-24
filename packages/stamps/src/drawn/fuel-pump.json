@@ -1,0 +1,32 @@
+{
+  "label": "Fuel pump",
+  "family": "Transport",
+  "note": "Carburant",
+  "first": false,
+  "rows": [
+    "........................",
+    "...mmmmmmmmmmm..........",
+    "..maaaaaaaaaaam.........",
+    "..mammmmmmmmmrm..N......",
+    "..mamWWWWWWWmrm..DDDDDD.",
+    "..mamW441441mrm..DSSSSD.",
+    "..mamW441441mrm..DSSSSD.",
+    "..mamW441441mrm..DSSSSD.",
+    "..mamW111111mrm..DDDDDD.",
+    "..mammmmmmmmmrm.....N...",
+    "..maooooooooorm.....N...",
+    "..maooooooooorm.....NN..",
+    "..maooooyoooorm.....NN..",
+    "..maoooyyyooormNNN..NN..",
+    "..maoooyyyooorm..N..NN..",
+    "..maooyyyyyoorm..NN..N..",
+    "..maoyyyyyyoorm..NN..N..",
+    "..maooyyyyyoorm..NN..N..",
+    "..maoooyyyooorm...NNNN..",
+    "..maooooooooorm...NNN...",
+    "NNNNNNNNNNNNNNNNN.......",
+    "NTTTTTTTTTTTTTTTN.......",
+    "NTDDDDDDDDDDDDDDN.......",
+    "NNNNNNNNNNNNNNNNN......."
+  ]
+}

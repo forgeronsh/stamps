@@ -1,0 +1,32 @@
+{
+  "label": "Shovel",
+  "family": "Tools",
+  "note": "Pelle",
+  "first": false,
+  "rows": [
+    ".........mmmmmm.........",
+    "........maaaaaam........",
+    "........ma....om........",
+    "........maooooom........",
+    ".........mzzzzm.........",
+    "..........zwwz..........",
+    "..........zwxz..........",
+    "..........zwxz..........",
+    "..........zwxz..........",
+    "..........zwxz..........",
+    "..........zwxz..........",
+    ".....DDDDDDDDDDDDDD.....",
+    ".....DSSSSSDDSSSSSD.....",
+    ".....DSWTTTDDTTTTTD.....",
+    ".....DSWTTTDDTTTTTD.....",
+    ".....DSWTTTDDTTTTTD.....",
+    ".....DSTTTTDDTTTTTD.....",
+    ".....DSTTTTDDTTTTTD.....",
+    "......DSTTTDDTTTTD......",
+    ".......DSTTTTTTTD.......",
+    "..7.....DSTTTTTD.....7..",
+    ".zzzz...DDSTTTDD...zzzz.",
+    "zzzzzz....DSTD....zzzzzz",
+    "zzzzzz.....DD.....zzzzzz"
+  ]
+}

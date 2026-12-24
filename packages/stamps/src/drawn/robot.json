@@ -1,0 +1,32 @@
+{
+  "label": "Robot",
+  "family": "Hardware",
+  "note": "Bras robot, automatisation",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "......DDD.......DDD.....",
+    ".....DWWWDmmmmmDWWWD....",
+    "....DWSSSWDaaaaDWSSD....",
+    "....DWSSSSDrrrrDWSSD....",
+    "....DWSSSSDmmmm.DDD.....",
+    ".....DWSSD.......DD.....",
+    "......DDDm.......DD.....",
+    "......marm.......DD.....",
+    "......marm.....NNNNNN...",
+    "......marm.....NNNNNN...",
+    "......marm.....N....N...",
+    "......marm.....N....N...",
+    "....mmmarmmm...N....N...",
+    "....mammmmam............",
+    "....maoooorm...zzzyyzzz.",
+    "....maoooorm...zppyyppz.",
+    ".NNNmarrrrrmNNNzpwyywxz.",
+    ".NTTmmmmmmmmTTNzpwwwwxz.",
+    ".NTDDDDDDDDDDDNzpwwwwxz.",
+    ".NTDDDDDDDDDDDNzpxxxxxz.",
+    ".NNNNNNNNNNNNNNzzzzzzzz."
+  ]
+}

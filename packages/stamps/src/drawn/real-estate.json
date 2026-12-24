@@ -1,0 +1,32 @@
+{
+  "label": "Real estate",
+  "family": "Trades",
+  "note": "Immobilier",
+  "first": false,
+  "rows": [
+    "........................",
+    "............rrr.........",
+    ".........m..rrr.........",
+    "........mam.rrr.........",
+    ".......maoamrrr.........",
+    "......maoooarrr.........",
+    ".....maoooooam..........",
+    "....maoooooooam.........",
+    "...maoooooooooam...xx...",
+    "..marrrrrrrrrrram..xx...",
+    ".mmmmmmmmmmmmmmmmm.xx...",
+    "...zcccccccccpzxxxxxxxxx",
+    "...zc222cc222pzxcccccccx",
+    "...zc222cc222pzxcrrrrryx",
+    "...zc222cc222pzxcyyyyyyx",
+    "...zcccccccccpzxcrrrryyx",
+    "...zccc4444ccpzxcyyyyyyx",
+    "...zccc4334ccpzxxxxxxxxx",
+    "...zccc4334ccpz....xx...",
+    "...zccc4334ccpz....xx...",
+    "...zccc4334ccpz....xx...",
+    "...zppp4334pppz....xx...",
+    "...zzzz4444zzzz....xx...",
+    "777777777777777777777777"
+  ]
+}

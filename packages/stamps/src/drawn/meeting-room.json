@@ -1,0 +1,32 @@
+{
+  "label": "Meeting room",
+  "family": "Places",
+  "note": "Salle de réunion",
+  "first": false,
+  "rows": [
+    ".....44444444444444.....",
+    ".....4WWWWWWWWWWWS4.....",
+    ".....4WTTTTTTWWWoS4.....",
+    ".....4WWWWWWWWWWoS4.....",
+    ".....4WTTTTWWW2WoS4.....",
+    ".....4WWWWWWWW2WoS4.....",
+    ".....4WWWWWWWW2WoS4.....",
+    ".....4SSSSSSSSSSSS4.....",
+    ".....44444444444444.....",
+    "...44.....4444.....44...",
+    "..4224...422224...4224..",
+    "..4234...423334...4234..",
+    "..4234...zzzzzz...4234..",
+    "..423zzzzppppppzzzz234..",
+    "..4zzpWWWwwwowwppppzz4..",
+    "..zppwWWWwwooowwwwwppz..",
+    ".zpwwwwwwwwwowWWWWwwwpz.",
+    "..zpxwwwwwwwwwWWWWwxxz..",
+    "...zzpxxxwwwwwwxxxxzz...",
+    ".....zzzzp4444xzzzz.....",
+    ".........422224.........",
+    ".........423334.........",
+    ".........423334.........",
+    "..........4444.........."
+  ]
+}

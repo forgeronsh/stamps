@@ -1,0 +1,32 @@
+{
+  "label": "Desk phone",
+  "family": "Hardware",
+  "note": "Téléphone fixe",
+  "first": false,
+  "rows": [
+    "........................",
+    ".....mmmmmmmmmmmmmm.....",
+    "...mmaaaaaaaaaaaaaamm...",
+    ".mmaaooooooooooooooaamm.",
+    ".maoooorrrrrrrrrrooooam.",
+    ".maooormmmmmmmmmmaooorm.",
+    ".maoorm..........maoorm.",
+    ".marrrm..........marrrm.",
+    "mmmmmm888888888888mmmmmm",
+    "..maaa855555555558aaam..",
+    "..maoo855555555558oorm..",
+    "..maoo888888888888oorm..",
+    "..maoooooooooooooooorm..",
+    "..maoooccooccooccooorm..",
+    "..maoooccooccooccooorm..",
+    "..maoooooooooooooooorm..",
+    "..maoooccooccooccooorm..",
+    "..maoooccooccooccooorm..",
+    "..maoooooooooooooooorm..",
+    "..maoooccooccooccooorm..",
+    "..maoooccooccooccooorm..",
+    "..marrrrrrrrrrrrrrrrrm..",
+    "...mmmmmmmmmmmmmmmmmm...",
+    "........................"
+  ]
+}

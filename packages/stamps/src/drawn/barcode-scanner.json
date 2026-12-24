@@ -1,0 +1,32 @@
+{
+  "label": "Barcode scanner",
+  "family": "Hardware",
+  "note": "Lecteur de codes-barres",
+  "first": false,
+  "rows": [
+    "........................",
+    ".NNNNNNNNNNNN...........",
+    ".NTTTTTTTTTTTN..........",
+    ".NTDoooooooDDTN.........",
+    ".NTDoooooooDDDTN........",
+    ".NTDDDDDDDDDDDDTN.......",
+    ".NTDDDDDDDDDDDDDTN......",
+    ".NTDDDDDDDDDDDDDDN......",
+    ".NTDDDDDDDDDDDDDDNi.....",
+    ".NNNNNNNNNNNNNNNNiii....",
+    "...NTTTTN........rrii...",
+    "...NTDDDNrr.....iiiiii..",
+    "...NTDDDNrr.....iiiiiii.",
+    "...NTDDDN......iiiiiiiii",
+    "...NTDDDN.DDDDDDDDDDDDDD",
+    "...NTDDDN.DWWWWWWWWWWWWD",
+    "...NTDDDN.DWNWNNWNWNWNWD",
+    "...NTDDDN.DWNWNNWNWNWNWD",
+    "...NNNNNN.DrrrrrrrrrrrrD",
+    "..........DWNWNNWNWNWNWD",
+    "..........DWNWNNWNWNWNWD",
+    "..........DWNWNNWNWNWNWD",
+    "..........DWWWWWWWWWWWWD",
+    "..........DDDDDDDDDDDDDD"
+  ]
+}

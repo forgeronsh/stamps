@@ -1,0 +1,32 @@
+{
+  "label": "Nurse",
+  "family": "People",
+  "note": "Soin",
+  "first": false,
+  "rows": [
+    "........TTTTTTTT........",
+    ".......TWWWrrWWWT.......",
+    ".......TWWrrrrWWT.......",
+    "......xTWWrrrrWWTx......",
+    ".....xwTWWWrrWWWTwx.....",
+    "....xwwwTTTTTTTTwwwx....",
+    "....xwwwxxxxxxxxwwwx....",
+    "....xwwxppppppppxwwx....",
+    "....xwwxppppppppxwwx....",
+    "....xwwxNppppppNxwwx....",
+    "....xwxpNppppppNpxwx....",
+    "....xwxppppwwppppxwx....",
+    "....xwxppmppppmppxwx....",
+    "....xwxzppmmmmppzxwx....",
+    "....xwx.zppppppz.xwx....",
+    "....xwx..zzzzzz..xwx....",
+    "....xxx..pppppp..xxx....",
+    ".....444WWWWWWWW444.....",
+    "....41111WWWWWW11114....",
+    "...4122222WWWW4444444...",
+    "..412222222WW24WrrW414..",
+    ".41222222222224WrrW4214.",
+    ".4122222222222444444224.",
+    ".4444444444444444444444."
+  ]
+}

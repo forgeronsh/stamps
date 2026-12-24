@@ -1,0 +1,32 @@
+{
+  "label": "Card reader",
+  "family": "Money",
+  "note": "Terminal de paiement",
+  "first": false,
+  "rows": [
+    ".....NNNNNNNNNNNNNN.....",
+    "....NTTTTTTTTTTTTTTN....",
+    "....NT444444444444DN....",
+    "....NT4WWWWWWWWWW4DN....",
+    "....NT4W4444411114DN....",
+    "....NT4W3331111114DN....",
+    "....NT4W1111111114DN....",
+    "....NT444444444444DN....",
+    "....NTDDDDDDDDDDDDDN....",
+    "....NTDSSDDSSDDSSDDN....",
+    "....NTDDDDDDDDDDDDDN....",
+    "....NTDSSDDSSDDSSDDN....",
+    "....NTDDDDDDDDDDDDDN....",
+    "....NTDSSDDSSDDSSDDN....",
+    "....NTDDDDDDDDDDDDDN....",
+    "....NTDrrDDyyDD66DDN....",
+    "....NNNNNNNNNNNNNNNN....",
+    "....NNNNNNNNNNNNNNNN....",
+    ".....mmmmmmmmmmmmmm.....",
+    ".....mmmmmmmmmmmmmm.....",
+    ".....maoooooooooorm.....",
+    ".....maccccoooooorm.....",
+    ".....marrrrrrrrrrrm.....",
+    ".....mmmmmmmmmmmmmm....."
+  ]
+}

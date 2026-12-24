@@ -1,0 +1,32 @@
+{
+  "label": "Office",
+  "family": "Places",
+  "note": "Bureaux",
+  "first": false,
+  "rows": [
+    "........................",
+    "..DDDDDDDDDDDDD.........",
+    "..DWWWWWWWWWWWD.........",
+    "..DWSSSSSSSSSTD.........",
+    "..DW33SS33S33TD.........",
+    "..DW33SS33S33TD.........",
+    "..DWSSSSSSSSSTD.........",
+    "..DWSSSSSSSSSTD.........",
+    "..DWyySS33S33TD44444444.",
+    "..DWyySS33S33TD22222224.",
+    "..DWSSSSSSSSSTD33333334.",
+    "..DWSSSSSSSSSTDyy33yy34.",
+    "..DW33SS33SyyTDyy33yy34.",
+    "..DW33SS33SyyTD33333334.",
+    "..DWSSSSSSSSSTD33333334.",
+    "..DWSSSSSSSSSTDyy33yy34.",
+    "..DW33SS33S33TDyy33yy34.",
+    "..DW33SS33S33TD33333334.",
+    "..DWSSSSSSSSSTD33333334.",
+    "..DWSSmmmmmSSTD31111334.",
+    "..DWSSmaaamSSTD31111334.",
+    "..DWSSmaoomSSTD31111334.",
+    "..DWTTmaoomTTTD31111334.",
+    "777777777777777777777777"
+  ]
+}

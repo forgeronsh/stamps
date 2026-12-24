@@ -1,0 +1,32 @@
+{
+  "label": "Hotel",
+  "family": "Places",
+  "note": "Hôtel, déplacement",
+  "first": false,
+  "rows": [
+    "....mmmmmmmmmmmmmmmm....",
+    "....mNNNNNNNNNNNNNNm....",
+    "....mNyyNNyyNNyyNyNm....",
+    "....mNyyNNyyNNyyNyNm....",
+    "....mNNNNNNNNNNNNNNm....",
+    "...kkkkkkkkkkkkkkkkkk...",
+    "...kiiiiiiiiiiiiiiiik...",
+    "...kijjjjjjjjjjjjjjjk...",
+    "...kiyyjjyyjjyyjjkkjk...",
+    "...kiyyjjyyjjyyjjkkjk...",
+    "...kijjjjjjjjjjjjjjjk...",
+    "...kijjjjjjjjjjjjjjjk...",
+    "...kiyyjjkkjjyyjjyyjk...",
+    "...kiyyjjkkjjyyjjyyjk...",
+    "...kijjjjjjjjjjjjjjjk...",
+    "...kijjmmmmmmmmmmjjjk...",
+    "...kijjmaWaaWaaWmjjjk...",
+    "...kijjmmmmmmmmmmjjjk...",
+    "...kijjjjkczzckjjjjjk...",
+    "...kijjjjkczzckjjjjjk...",
+    "...kijjjjkczzckjjjjjk...",
+    "...kijjjjkczzckjjjjjk...",
+    "...kkkkkkkkzzkkkkkkkk...",
+    "777777777777777777777777"
+  ]
+}

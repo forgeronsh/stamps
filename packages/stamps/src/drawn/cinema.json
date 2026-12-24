@@ -1,0 +1,32 @@
+{
+  "label": "Cinema",
+  "family": "Trades",
+  "note": "Cinéma",
+  "first": false,
+  "rows": [
+    "........................",
+    ".................NNNNN..",
+    ".............NNNNWWNNN..",
+    ".........NNNNNWWWWNNNWN.",
+    ".....NNNNWNNNWWWWNNNNNN.",
+    ".NNNNWWWWNNNWWWNNNN.....",
+    "..NNWWWWNNNNNNN.........",
+    "..NWWWWNNNN.............",
+    "..NNNNN.................",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    ".NWWWTTTWWWTTTWWWTTTWWN.",
+    ".NWWDDDWWWDDDWWWDDDWWWN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    ".NTyyyDDDDmmmmDDDD222DN.",
+    ".NTDDDDDDmaaaamDDDDDDDN.",
+    ".NTyyyDDmaoccoamDD222DN.",
+    ".NTDDDDDmaocccomDDDDDDN.",
+    ".NTDDDDDmaocccomDDDDDDN.",
+    ".NTDDDDDDmaccomDDDDDDDN.",
+    ".NTDDDDDDDmmmmDDDDDDDDN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    "........................"
+  ]
+}

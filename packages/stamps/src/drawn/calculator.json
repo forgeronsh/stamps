@@ -1,0 +1,32 @@
+{
+  "label": "Calculator",
+  "family": "Money",
+  "note": "Calculatrice",
+  "first": false,
+  "rows": [
+    "....NNNNNNNNNNNNNNNN....",
+    "...NTTTTTTTTTTTTTTTTN...",
+    "...NT88888888888888DN...",
+    "...NT85555555555558DN...",
+    "...NT85555558585858DN...",
+    "...NT85555558585858DN...",
+    "...NT85555555555558DN...",
+    "...NT88888888888888DN...",
+    "...NTDDDDDDDDDDDDDDDN...",
+    "...NTDDDDDDDDDDDDDDDN...",
+    "...NTWWWDWWWDWWWDyyDN...",
+    "...NTWWWDWWWDWWWDyyDN...",
+    "...NTSSSDSSSDSSSDyyDN...",
+    "...NTDDDDDDDDDDDDDDDN...",
+    "...NTWWWDWWWDWWWDooDN...",
+    "...NTWWWDWWWDWWWDooDN...",
+    "...NTSSSDSSSDSSSDooDN...",
+    "...NTDDDDDDDDDDDDooDN...",
+    "...NTWWWDWWWDWWWDooDN...",
+    "...NTWWWDWWWDWWWDooDN...",
+    "...NTSSSDSSSDSSSDrrDN...",
+    "...NTDDDDDDDDDDDDDDDN...",
+    "...NTDDDDDDDDDDDDDDDN...",
+    "....NNNNNNNNNNNNNNNN...."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Reception",
+  "family": "Places",
+  "note": "Accueil",
+  "first": false,
+  "rows": [
+    "...........xx...........",
+    "...........xx...........",
+    "........xxxxxxxx........",
+    "......xxccccccccxx......",
+    ".....Wccyyyyyyyyccx.....",
+    ".....xcyyyyyyyyyyax.....",
+    "....Wcyyyyyyyyyyyycx....",
+    "....xcyyyyyyyyyyyyax....",
+    "....xcaaaaaaaaaaaaax....",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    "..xyyyyyyyyyyyyyyyyyyx..",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    "zzzzzzzzzzzzzzzzzzzzzzzz",
+    "zccccccccccccccccccccccz",
+    "zcpppppppppppppppppppppz",
+    "zzzzzzzzzzzzzzzzzzzzzzzz",
+    "zwxxxxxxxxxxxxxxxxxxxxxz",
+    "zwxxxxxxzzzzzzzzxxxxxxxz",
+    "zwxxxxxxz333333zxxxxxxxz",
+    "zwxxxxxxz3WWWW3zxxxxxxxz",
+    "zwxxxxxxz333333zxxxxxxxz",
+    "zwxxxxxxzzzzzzzzxxxxxxxz",
+    "zwxxxxxxxxxxxxxxxxxxxxxz",
+    "zzzzzzzzzzzzzzzzzzzzzzzz"
+  ]
+}

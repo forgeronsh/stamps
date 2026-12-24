@@ -1,0 +1,32 @@
+{
+  "label": "Quote",
+  "family": "Documents",
+  "note": "Devis",
+  "first": false,
+  "rows": [
+    ".4444444444444444.......",
+    ".4WWWWWWWWWWWWWS4.......",
+    ".4W666666666666S4.......",
+    ".4W666666666666S4.......",
+    ".4W666666666666S4.......",
+    ".4WWWWWWWWWWWWWS4.......",
+    ".4WWWWWWWWWWWWWS4.......",
+    ".4WWSSSSSSSSSWWS4.......",
+    ".4WWWWWWWWWWWWWS4.......",
+    ".4WWSSSSSSSWWWWS4.......",
+    ".4WWWWWWWWWWWWWS4.......",
+    ".4WWSSSSSSSSSWWS4.......",
+    ".4WWWWWWWWWWWxxxxxxxxxxx",
+    ".4WWSSSSSWWWxccccccccccx",
+    ".4WWWWWWWWWxcyyyxxxxxxax",
+    ".4WWWWWWWWxcyyyxxyyyyyax",
+    ".4WWWWWWWxcyxxyyxxxxxyax",
+    ".4WW444444xcxxyxxyyyyyax",
+    ".4WW444444Wxcyyyxxxxxxax",
+    ".4WWWWWWWWWWxcaaaaaaaaax",
+    ".4WWWWWWWWWWWxxxxxxxxxxx",
+    ".4SSSSSSSSSSSSSS4.......",
+    ".4444444444444444.......",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Hard drive",
+  "family": "Hardware",
+  "note": "Disque dur",
+  "first": false,
+  "rows": [
+    "....DDDDDDDDDDDDDDDD....",
+    "...DDWWWWWWWWWWWWWWDD...",
+    "...DWSSSSSSSSSSSSSSTD...",
+    "...DWSSSDDDDDDDSSSSTD...",
+    "...DWSSD11WWWWSDSSSTD...",
+    "...DWSD11WWWWWWSDSSTD...",
+    "...DWDWWWWWWWWWWSDSTD...",
+    "...DWDWWWWWWWWWWSDSTD...",
+    "...DDWWWWWDDDWWWWSDTD...",
+    "...DDWWWWDTTTDWWWSDTD...",
+    "...DDWWWWDTTTDWWWSDTD...",
+    "...DDSWWWWDDDWWWWSDTD...",
+    "...DWDWWWmmmWWWWSDSTD...",
+    "...DWDSWWWmomWWWSDSTD...",
+    "...DWSDSWWWmmWWSDSSTD...",
+    "...DWSSDSSSmomSDSSSTD...",
+    "...DWSSSDDDDmomSSSSTD...",
+    "...DWSSSSSSSSmmSSSSTD...",
+    "...DWSSSSSSSSmomSSSTD...",
+    "...DWSSSSSSSSSmmmSSTD...",
+    "...DW666666SSSSSSSSTD...",
+    "...DW666666SSSSSSSSTD...",
+    "...DDTTTTTTTTTTTTTTDD...",
+    "....DDDDDDDDDDDDDDDD...."
+  ]
+}

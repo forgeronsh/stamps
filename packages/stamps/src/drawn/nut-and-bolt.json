@@ -1,0 +1,32 @@
+{
+  "label": "Nut and bolt",
+  "family": "Tools",
+  "note": "Vis et écrou",
+  "first": false,
+  "rows": [
+    "........................",
+    ".DDDDDDDDD..............",
+    ".DSSDSSSDSD.............",
+    ".DSTDTTTDTSD............",
+    "DSTTDTTTDTTD............",
+    ".DSTDTTTDTTD............",
+    ".DSTDTTTDTD.............",
+    ".DDDDDDDDDD.............",
+    "...DDDDDD...............",
+    "...DWWWWD.....xxxxxx....",
+    "...DDDDDD.....xyyyyyx...",
+    "...DWSSTD....xyaaaaayx..",
+    "...DDDDDD....xyaaaaaox..",
+    "...DWSSTD...xyaaxxxaayx.",
+    "...DDDDDD..xyaax...xaayx",
+    "...DWSSTD..xyax....xaaox",
+    "...DDDDDD..xyax....xaaox",
+    "...DWSSTD..xyaax..xxaaox",
+    "...DDDDDD...xyaaxxaaaox.",
+    "...DWSSTD....xyaaaaaox..",
+    "...DDDDDD....xyoooooox..",
+    "...DWTTTD.....xxxxxxx...",
+    "...DDDDDD...............",
+    "........................"
+  ]
+}

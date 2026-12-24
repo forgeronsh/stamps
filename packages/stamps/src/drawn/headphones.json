@@ -1,0 +1,32 @@
+{
+  "label": "Headphones",
+  "family": "Hardware",
+  "note": "Casque audio",
+  "first": false,
+  "rows": [
+    "........................",
+    ".......DDDDDDDDDD.......",
+    "......DDDDTTDDDDDD......",
+    ".....DDTTTDDDDDDDDD.....",
+    ".....DTT........DDD.....",
+    "....DDTD........DDDD....",
+    "...DDTD..........DDDD...",
+    "..DDTD............DDDD..",
+    "..DDT..............DDD..",
+    "..DTT..............DDD..",
+    "..DTD..............DDD..",
+    "..DTD..............DDD..",
+    "..Dmmm............mmmD..",
+    "..maaaNN........NNaaam..",
+    ".maoooNN........NNoooam.",
+    ".maoooNN........NNooorm.",
+    ".maoooNN........NNooorm.",
+    ".maoooNN........NNooorm.",
+    ".maoooNN........NNooorm.",
+    ".maoooNN........NNooorm.",
+    ".maoooNN........NNooorm.",
+    "..marrNN........NNarrm..",
+    "...mmm............mmm...",
+    "........................"
+  ]
+}

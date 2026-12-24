@@ -1,0 +1,32 @@
+{
+  "label": "Manager",
+  "family": "People",
+  "note": "Responsable",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........NNNNNNNN........",
+    ".......NNNNNNNNNN.......",
+    ".....NNNNNNNNNNNNNN.....",
+    ".....NNNNNNNNNNNNNN.....",
+    ".....NNNNNNNNNNNNNN.....",
+    ".....NNNwwwwwwwwNNN.....",
+    ".....NNNwwwwwwwwNNN.....",
+    "......zwNwwwwwwNwz......",
+    "......zwNwwwwwwNwz......",
+    "......zwwwwxxwwwwz......",
+    "......zwwmwwwwmwwz......",
+    ".......zwwmmmmwwz.......",
+    "........zwwwwwwz........",
+    ".........zzzzzz.........",
+    ".........wwwwww.........",
+    ".....NNNWWWWWWWWNNzzz...",
+    "....N3333WWmmWW3zzzzzzz.",
+    "...N344444WooW44zwwwwwz.",
+    "..N34444444oo444zwxxxxz.",
+    ".N344444444oo444zwxxxxz.",
+    ".N344444444oo444zwxxxxz.",
+    ".NNNNNNNNNNNNNNNzzzzzzz."
+  ]
+}

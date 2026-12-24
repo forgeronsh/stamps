@@ -1,0 +1,32 @@
+{
+  "label": "Santé",
+  "family": "Trades",
+  "note": "Soins et officines",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    ".........DDDDDD.........",
+    "........DDDDDDDD........",
+    "........DD....DD........",
+    "........DD....DD........",
+    "..TTTTTTTTTTTTTTTTTTTT..",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TWWWWWWWW5666WWWWWWWST.",
+    ".TWWWWWWWW5666WWWWWWWST.",
+    ".TWWWWWWWW5666WWWWWWWST.",
+    ".TWWWWW5555666666WWWWST.",
+    ".TWWWWW6666666666WWWWST.",
+    ".TWWWWW6666666666WWWWST.",
+    ".TWWWWW6666666666WWWWST.",
+    ".TWWWWWWWW6666WWWWWWWST.",
+    ".TWWWWWWWW6666WWWWWWWST.",
+    ".TWWWWWWWW6666WWWWWWWST.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".6666666666666666666666.",
+    ".6666666666666666666666.",
+    "..TTTTTTTTTTTTTTTTTTTT..",
+    "........................",
+    "........................"
+  ]
+}

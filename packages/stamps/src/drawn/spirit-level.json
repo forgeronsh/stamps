@@ -1,0 +1,32 @@
+{
+  "label": "Spirit level",
+  "family": "Tools",
+  "note": "Niveau",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "xccccccccccccccccccccccx",
+    "xcyyyyyy88888888yyyyyyax",
+    "xcyyyyy8WW8WW8WW8yyyyyax",
+    "xc8888y8W58WW8568y8888ax",
+    "xc8558y8W58WW8568y8558ax",
+    "xc8888y8W68668668y8888ax",
+    "xcyyyyyy88888888yyyyyyax",
+    "xcyyyyyyyyyyyyyyyyyyyyax",
+    "xxxxxxxxxxxxxxxxxxxxxxxx",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "........................",
+    "........................",
+    "wwwwxxxxxxwwwwxxxxxxwwww",
+    "wwwwwwwwwwwwwwwwwwwwwwww",
+    "zzzzzzzzzzzzzzzzzzzzzzzz",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Tablet",
+  "family": "Hardware",
+  "note": "Tablette",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    ".DDDDDDDDDDDDDDDDDDD....",
+    "DWWWWWWWWWWWWWWWWWWWD...",
+    "DWDDDDDDDDDDDDDDDDDTD...",
+    "DWDWWWWWWWWWWWWWWWDTD...",
+    "DWDW222222WTTTTTTWDT444.",
+    "DWDW222222WWWWWWWWDT4W4.",
+    "DWDW222722WTTTTTWWD4WW4.",
+    "DWDW227772WWWWWWWWD4W4..",
+    "DWDW277777WTTTTTTW4WW4..",
+    "DWDWWWWWWWWWWWWWWW4W4...",
+    "DWDWWWWWWWWWWWWWWW4W4...",
+    "DWDWooooooooooWWW4W4D...",
+    "DWDWooooooooooWWW4W4D...",
+    "DWDWWWWWWWWWWWWW4W4TD...",
+    "DWDDDDDDDDDDDDDD4W4TD...",
+    "DWTTTTTTTTTTTTT4W4TTD...",
+    ".DDDDDDDDDDDDDDNN4DD....",
+    "...............N........",
+    "........................",
+    "........................",
+    "........................"
+  ]
+}

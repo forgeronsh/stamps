@@ -1,0 +1,32 @@
+{
+  "label": "Tape measure",
+  "family": "Tools",
+  "note": "Mètre",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "...mmmmmmmmmmm..........",
+    "..maaaaaaaaaaam.........",
+    ".maoooooooooooam........",
+    ".maooooooooooorm........",
+    ".maoooNNNNNooorm........",
+    ".maooNTTTTTNoorm........",
+    ".maoNTDDNDDTNorm........",
+    ".maoNTDNyNDDNorm........",
+    ".maoNTNyyyNDNorm........",
+    ".maoNTDNyNDDNorm........",
+    ".maoNTDDNDDDNorm........",
+    ".maooNTDDDDNoorm........",
+    ".maoooNNNNNooorm........",
+    ".maooooooooooorm......DD",
+    ".maooooooooooormxxxxxxDD",
+    ".maoccccccoooormccccccDD",
+    ".maoccccccoooormyNyyyNDD",
+    "..marrrrrrrrrrmNyNyNyNDD",
+    "...mmmmmmmmmmmxxxxxxxxDD",
+    "......................DD",
+    "........................"
+  ]
+}

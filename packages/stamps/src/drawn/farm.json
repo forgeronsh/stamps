@@ -1,0 +1,32 @@
+{
+  "label": "Farm",
+  "family": "Trades",
+  "note": "Agriculture",
+  "first": false,
+  "rows": [
+    "...................T....",
+    "..................T.....",
+    "..8888888888.......T....",
+    "..8555555558.....DD.....",
+    "..8588888888.....DD.....",
+    "..858WWWWW88.....DD.....",
+    "..858W111188.....DD.....",
+    "..858W111188.....DD.....",
+    "..858W111188.....DD.....",
+    "..858888888888888DD88...",
+    "..85666666685555555558..",
+    "..856NNN666866yyyyyy78..",
+    "..8NNDDDNN686666666678..",
+    "..NDDNNNDDN866yyyyyy78..",
+    ".NDNNNxNNNDN6666666678..",
+    ".NDNxxyxxNNN7777777778..",
+    "NDNNxyyyxNNDN88888NNN...",
+    "NDNxyyyyyxNNN....NDDDN..",
+    "NDNNxyyyxNNNN...NDNyNDN.",
+    ".NDNxxyxxNNN....NDyyyNN.",
+    ".NDNNNxNNNNN....NDyyyNN.",
+    "..NDNNNNNNN.....NDNyNNN.",
+    "...NNDNNNN.......NDNNN..",
+    "xxxxxxxxxxxxxxxxxxxxxxxx"
+  ]
+}

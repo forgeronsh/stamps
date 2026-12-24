@@ -1,0 +1,32 @@
+{
+  "label": "Motorbike",
+  "family": "Transport",
+  "note": "Moto",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    ".............NNNNN......",
+    "...............T........",
+    "...............TTxxx....",
+    "..zzzzzzzmmmmmmmTxyx....",
+    ".zwwwwwwwzaaaaaamxxx....",
+    "..zzzzzzzaooooormT......",
+    ".......maoooooormT......",
+    ".......maoooooormT......",
+    "...NNNNmaooDoorm.TTNN...",
+    ".NNDDDmaoDDWDDrmNTTDDNN.",
+    ".NDNNNNmaDWSWDmNDTTNNDN.",
+    "NDNDDDDNmDWSSDmDNDTTDNDN",
+    "NDNDSSDNNDDWDDNDNDTTDNNN",
+    "NDNDDDDNTT.D..NDNDDDDNNN",
+    ".NDNTTTTN......NDNNNNNN.",
+    ".NTTNNNNN......NNDNNNNN.",
+    "...NNNN..........NNNN...",
+    "........................",
+    "........................"
+  ]
+}
