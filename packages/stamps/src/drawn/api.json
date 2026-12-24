@@ -1,0 +1,32 @@
+{
+  "label": "API",
+  "family": "Framework",
+  "note": "Une prise pour les autres logiciels",
+  "first": false,
+  "rows": [
+    "........................",
+    "...TTTTTTTTTTTTTTTTTT...",
+    "..TWWWWWWWWWWWWWWWWWST..",
+    ".TWWTWWW33333333WWWTWST.",
+    ".TWWWWWW33333333WWWWWST.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TWWW44444444444444WWST.",
+    ".TWW4111111111111114WST.",
+    ".TWW4662244444422yy4WST.",
+    ".TWW412224NNNN422234WST.",
+    ".TWW41444NNNNNN44434WST.",
+    ".TWW414NNNNNNNNNN434WST.",
+    ".TWW414NNNNNNNNNN434WST.",
+    ".TWW414yNyNyNyNyN434WST.",
+    ".TWW414yNyNyNyNyN434WST.",
+    ".TWW414yNyNyNyNyN434WST.",
+    ".TWW4144444444444434WST.",
+    ".TWW4133333333333334WST.",
+    ".TWWW44444444444444WWST.",
+    ".TWWWWWWWSSSSSSWWWWWWST.",
+    ".TSWTWWWWWWWWWWWWWWTWST.",
+    "..TSSSSSSSSSSSSSSSSSST..",
+    "...TTTTTTTTTTTTTTTTTT...",
+    "........................"
+  ]
+}

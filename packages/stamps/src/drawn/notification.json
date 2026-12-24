@@ -1,0 +1,32 @@
+{
+  "label": "Notification",
+  "family": "Moments",
+  "note": "Quelque chose t’attend",
+  "first": true,
+  "rows": [
+    "........................",
+    "..........xxxx...mmmm...",
+    "..........xxxx..maaaam..",
+    "........xxyyyyxmaoccoam.",
+    ".......xyyaaaaymaoccoom.",
+    "......xycaaaaaamaoccoom.",
+    ".....xycaaaaaaamaooooom.",
+    ".....xycaaaaaaamaoccoom.",
+    ".....xycaaaaaaaamaooom..",
+    "....xyacaaaaaaaaammmm...",
+    "....xyacaaaaaaaaaaayx...",
+    "....xyacaaaaaaaaaaaox...",
+    "....xyaaaaaaaaaaaaaox...",
+    "...xyaaaaaaaaaaaaaaox...",
+    "...xxyyyyyyyyyyyyyyxyx..",
+    "...xxxxxxxxxxxxxxxxxox..",
+    "...xyaaaaaaaaaaaaaaaox..",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    ".xccccccccccccccccccccx.",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    ".........maooom.........",
+    ".........maooom.........",
+    ".........maooom.........",
+    "..........mmmm.........."
+  ]
+}

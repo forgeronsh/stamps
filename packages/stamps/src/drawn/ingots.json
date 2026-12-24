@@ -1,0 +1,32 @@
+{
+  "label": "Ingots",
+  "family": "The forge",
+  "note": "Livrables, versions",
+  "first": false,
+  "rows": [
+    "........................",
+    "....................y...",
+    "....y..............y.y..",
+    "...y.y..mmmmmmm.....y...",
+    "....y...aaaaaaam........",
+    "........aaaaaaam........",
+    ".......moooooooom.......",
+    ".......morrrrroom...y...",
+    ".......moooooooom.......",
+    "......moooooooooom......",
+    "......mmmmmmmmmmmm......",
+    "........................",
+    "........................",
+    "...xxxxxxx....xxxxxxx...",
+    "...yyyyyyyx...yyyyyyyx..",
+    "...yyyyyyyx...yyyyyyyx..",
+    "..xaaaaaaaax.xaaaaaaaax.",
+    "..xaxxxxxaax.xaxxxxxaax.",
+    "..xaaaaaaaax.xaaaaaaaax.",
+    ".xaaaaaaaaaaxaaaaaaaaaax",
+    ".xxxxxxxxxxxxxxxxxxxxxxx",
+    "........................",
+    "........................",
+    "........................"
+  ]
+}

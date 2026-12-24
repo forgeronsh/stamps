@@ -1,0 +1,32 @@
+{
+  "label": "Seal",
+  "family": "Trust",
+  "note": "L’app est scellée",
+  "first": true,
+  "rows": [
+    "........................",
+    "..........mmmm..........",
+    ".......mmmaaaammm.......",
+    "......maaaooooaaam......",
+    ".....maooommmmoooammmmm.",
+    "....maoommrrrrmmooaaaam.",
+    "...maoomrrrrrrrrmoooooam",
+    "...maomcccccccccrmooorm.",
+    "..maomrccccccccrrrmoorm.",
+    "..maomrrccccccrrrrmorm..",
+    "..maomrrrccccrrrrrmorm..",
+    "..maomrrrcccrrrrrrmorm..",
+    "..maomrrrcccrrrrrrmorm..",
+    "..maomrrcccccrrrrrmorm..",
+    "..maomrcccccccccrrmorm..",
+    "...maomcccccccccrmorm...",
+    "...maoomrrrrrrrrmoorm...",
+    "...maooommrrrrmmoorm....",
+    "..maoooooommmmoooooam...",
+    "..maooorrrooooroooorm...",
+    "...marrmmmarrrmaooorm...",
+    "....mmm...mmmm.marrrm...",
+    "................mmmm....",
+    "........................"
+  ]
+}

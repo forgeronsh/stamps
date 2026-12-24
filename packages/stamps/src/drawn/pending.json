@@ -1,0 +1,32 @@
+{
+  "label": "Pending",
+  "family": "Moments",
+  "note": "Le temps d’un café",
+  "first": false,
+  "rows": [
+    ".......T....T...........",
+    ".......TT...TT..........",
+    "........T....T..........",
+    ".......T....T...........",
+    "......T....T............",
+    "......TT...TT...........",
+    ".......T....T...........",
+    "........................",
+    "....zzzzzzzzzzzz........",
+    "...mzzzzzzzzzzzzm.......",
+    "..maooooooooooooammmmm..",
+    "..maoooooooooooormoooom.",
+    "..maoooooooooooormmmoom.",
+    "..maoocccccccooorm..mom.",
+    "..maoocccccccooorm..mom.",
+    "..maoocccccccooorm..mom.",
+    "..maoooooooooooormmmoom.",
+    "..maoooooooooooormmmmm..",
+    "..maoooooooooooorm......",
+    "...marrrrrrrrrrrm.......",
+    ".TTTTTTTTTTTTTTTTTTT....",
+    "TWWWWWWWWWWWWWWWWWWWT...",
+    ".TTTTTTTTTTTTTTTTTTT....",
+    "........................"
+  ]
+}

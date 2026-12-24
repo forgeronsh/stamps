@@ -1,0 +1,32 @@
+{
+  "label": "Success",
+  "family": "Moments",
+  "note": "C’est fait, bravo",
+  "first": true,
+  "rows": [
+    ".....xxxxxxxxxxxxxx.....",
+    "......xyyyyyyyyyyyx.....",
+    "....x.xyaaaaaaaaaoxx....",
+    "..xxaxxyaaaaoaaaaoxaxx..",
+    ".xaaaaxyaaaaoaaaaoxaaax.",
+    ".xaa..xyaaaoooaaaox.aax.",
+    "xaa...xyaoooooooaox..aax",
+    ".xaa..xyaaoooooaaox.aax.",
+    ".xaaaaxyaaaoooaaaoxaaax.",
+    "..xxaxxyaaooaooaoxxaxx..",
+    "....x..xyaoaaaoaox.x....",
+    "........xyaaaaaox.......",
+    ".........xyoooox........",
+    "..........xxxxx.........",
+    "..........xxxx..........",
+    "..........xxxx..........",
+    "..........xxxx..........",
+    "..........xxxx..........",
+    ".......NNNNNNNNNN.......",
+    "......N3333333333N......",
+    "......N3444444444N......",
+    "......N3444444444N......",
+    ".......NNNNNNNNNN.......",
+    "........................"
+  ]
+}

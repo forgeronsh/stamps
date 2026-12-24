@@ -1,0 +1,32 @@
+{
+  "label": "Building",
+  "family": "Trades",
+  "note": "Chantiers et artisans",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "..........xxxx..........",
+    ".........xccccx.........",
+    ".........xcyyyx.........",
+    ".......xxxcyyyxxx.......",
+    "......xyyxcyyyxyyx......",
+    ".....xyaaxcyyyxaayx.....",
+    "....xyaaaNNNNNNaaayx....",
+    "....xoaaNTT44TTNaaox....",
+    "...xyoaaNT4WW4DNaaoyx...",
+    "...xyoaaNT4W14DNaaoox...",
+    "...xyoaaNT4W14DNaaoox...",
+    "..xyaoaaNTD44DDNaaoayx..",
+    "..xyaoaaaNNNNNNaaaoaox..",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "xyyyyyyyyyyyyyyyyyyyyyyx",
+    "xyaaaaaaaaaaaaaaaaaaaaax",
+    "xyaaaaaaaaaaaaaaaaaaaaax",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    ".zzzzzzzzzzzzzzzzzzzzzz.",
+    "........................",
+    "........................",
+    "........................"
+  ]
+}

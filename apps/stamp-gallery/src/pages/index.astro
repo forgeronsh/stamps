@@ -1,0 +1,12 @@
+---
+import { STAMPS } from "@forgeron/stamps/catalog";
+import Landing from "../components/Landing";
+import Layout from "../components/Layout.astro";
+---
+
+<Layout
+  title="Forgeron stamps"
+  description={`${STAMPS.length} colour pixel drawings for apps, services, trades and moments.`}
+>
+  <Landing client:load />
+</Layout>

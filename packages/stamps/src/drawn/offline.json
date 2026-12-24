@@ -1,0 +1,32 @@
+{
+  "label": "Offline",
+  "family": "Moments",
+  "note": "Plus de réseau",
+  "first": false,
+  "rows": [
+    "........................",
+    "..........DDDDD.........",
+    ".........DSSSSSD........",
+    "........DSTTTTTSD.......",
+    ".......DSTTTTTTTSD......",
+    "......DSTTTTTTTTTSD.....",
+    "...DDDSTTTTTTTTTTTSDDD..",
+    "..DSSSTTTTTTTTTTTTTSSSD.",
+    "..DSTTTTTTTTTTTTTTTTTTD.",
+    "..DSTTTTTTTTTTTTTTTTTTD.",
+    ".DSTTTTTTTTTTTTTTTTTTTSD",
+    "..DSTTTTTTTTooooTTTTTTD.",
+    "..DSTTTTTTTToccoTTTTTTD.",
+    "..DSTTTTTTTocyoTTTTTTTD.",
+    "...DDDSDDDDocyoDDDSDDD..",
+    "......D...ocyycoo.D.....",
+    "..........ocyyyco.......",
+    "....3....oocyyyo...3....",
+    "....3......ocyo....3....",
+    "...3.......oco....3.....",
+    "......3....oo........3..",
+    "......3...oo.........3..",
+    ".....3....o.........3...",
+    "........................"
+  ]
+}

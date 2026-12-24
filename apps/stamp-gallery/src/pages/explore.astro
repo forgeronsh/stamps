@@ -1,0 +1,13 @@
+---
+import { STAMPS } from "@forgeron/stamps/catalog";
+import Explore from "../components/Explore";
+import Layout from "../components/Layout.astro";
+---
+
+<Layout
+  title="Explore the stamps · Forgeron stamps"
+  description={`${STAMPS.length} colour pixel stamps: search, filter by family, copy or download.`}
+  tool
+>
+  <Explore client:only="react" />
+</Layout>

@@ -1,0 +1,32 @@
+{
+  "label": "Maintenance",
+  "family": "Moments",
+  "note": "On répare, on revient",
+  "first": false,
+  "rows": [
+    "..........mmmm..........",
+    "..........maaam.........",
+    "..........maorm.........",
+    "..........maorm.........",
+    ".........maoooam........",
+    ".........maooorm........",
+    ".........WWWWWWS........",
+    "........WWWWWWWWS.......",
+    "........WWWWWWWWS.......",
+    "........maooooorm.......",
+    ".......maoooooorm.......",
+    ".......maoooooooam......",
+    ".......maooooooorm......",
+    ".......WWWWWWWWWWS......",
+    "......WWWWWWWWWWWWS.....",
+    "......WWWWWWWWWWWWS.....",
+    "......maooooooooorm.....",
+    ".....maoooooooooooam....",
+    ".....marrrrrrrrrrrrm....",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    ".maaaaaaaaaaaaaaaaaaaam.",
+    ".maooooooooooooooooooom.",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    "........................"
+  ]
+}

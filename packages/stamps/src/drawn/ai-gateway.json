@@ -1,0 +1,32 @@
+{
+  "label": "AI Gateway",
+  "family": "Forgeron Cloud",
+  "note": "Les modèles d’IA",
+  "first": true,
+  "rows": [
+    ".....TD..TD..TD..TD.....",
+    ".....TD..TD..TD..TD.....",
+    ".....TD..TD..TD..TD.....",
+    "....NNNNNNNNNNNNNNNN....",
+    "...N3333333333333333N...",
+    "TTTN3244444444444424NTTT",
+    "DDDN344mmmmmmmmmm444NDDD",
+    "...N34maaaaaaaaaam44N...",
+    "...N34maooocoooorm44N...",
+    "TTTN34maooocoooorm44NTTT",
+    "DDDN34maoocccooorm44NDDD",
+    "...N34macccccccorm44N...",
+    "...N34maoocccooorm44N...",
+    "TTTN34maooocooyorm44NTTT",
+    "DDDN34maooocoyyyrm44NDDD",
+    "...N34maooooooyorm44N...",
+    "...N34marrrrrrrrrm44N...",
+    "TTTN344mmmmmmmmmm444NTTT",
+    "DDDN3244444444444424NDDD",
+    "...N3444444444444444N...",
+    "....NNNNNNNNNNNNNNNN....",
+    ".....TD..TD..TD..TD.....",
+    ".....TD..TD..TD..TD.....",
+    ".....TD..TD..TD..TD....."
+  ]
+}

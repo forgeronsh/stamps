@@ -1,0 +1,32 @@
+{
+  "label": "Passkey",
+  "family": "Trust",
+  "note": "Entrer sans mot de passe",
+  "first": true,
+  "rows": [
+    "........................",
+    "....NNNNNNNNNNNNNNNN....",
+    "...N3333333333333333N...",
+    "..N3444444aaaa4444443N..",
+    ".N344444aaaaaaaa444443N.",
+    ".N34444aa444444aa44444N.",
+    ".N3444a44oooooo44a4444N.",
+    ".N344aa4oo4444oo4aa444N.",
+    ".N344a4oo44yy44oo4a444N.",
+    ".N34aa4o44y44y44o4aa44N.",
+    ".N34a4oo4y4444y4oo4a44N.",
+    ".N34a4o44y4cc4y44o4a44N.",
+    ".N34a4o44y4cc4y44o4a44N.",
+    ".N34a4o44y4cc4y44o4a44N.",
+    ".N34a4oo4y4cc4y4oo4a44N.",
+    ".N34aa4o444cc444o4aa44N.",
+    ".N344a4oo44cc44oo4a444N.",
+    ".N344aa4oo4cc4oo4aa444N.",
+    ".N3444a44oo44oo44a4444N.",
+    ".N34444444444444444444N.",
+    "..N344444444444444444N..",
+    "...N3444444444444444N...",
+    "....NNNNNNNNNNNNNNNN....",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Builds",
+  "family": "Forgeron Cloud",
+  "note": "Fabriquer et livrer",
+  "first": true,
+  "rows": [
+    "........................",
+    "........................",
+    "...........zzz..........",
+    ".........zzccczz........",
+    ".....ooooocpppcczz......",
+    ".....zzoooooppppcczz....",
+    "...zzccppoooooppppcczz..",
+    ".zzzcppppppoooooppppczz.",
+    ".zwwzzcpppppoooooopzzxz.",
+    ".zwwwwzzcpppppoooooxxxz.",
+    ".zwwwwwwzzcpppproooxxxz.",
+    ".zwwwwwwwwzzczzroooxxxz.",
+    ".zwwwwwwwwwwzxxroooxxxz.",
+    ".zwwwwwwwwwwzxxroooxxxz.",
+    ".zwwwwzwwwwwzxxroooxxxz.",
+    ".zwwwzzzwwwwzxxroooxxxz.",
+    ".zwwzwzwzwwwzxxxxxxxxxz.",
+    ".zwwwwzwwwwwzxxxxxxxxxz.",
+    "..zzwwzwwwwwzxxxxxxxxzz.",
+    "....zzwwwwwwzxxxxxxzz...",
+    "......zzwwwwzxxxxzz.....",
+    "........zzwwzxxzz.......",
+    "..........zzzzz.........",
+    "...........zz..........."
+  ]
+}

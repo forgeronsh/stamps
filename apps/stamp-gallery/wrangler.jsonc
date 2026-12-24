@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "forgeron-stamps",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist" },
+  // The zone has a generic route *.forgeron.sh/* to the cloud, which wins over a custom domain alone
+  // (404 "No such Organization"): the explicit route below takes the host back.
+  "routes": [
+    { "pattern": "stamps.forgeron.sh", "custom_domain": true },
+    { "pattern": "stamps.forgeron.sh/*", "zone_name": "forgeron.sh" },
+  ],
+  // Production is stamps.forgeron.sh (a release of @forgeron/stamps). A pull request uploads a version
+  // that is not deployed and answers on its own https://<prefix>-forgeron-stamps.<account>.workers.dev.
+  "workers_dev": false,
+  "preview_urls": true,
+}

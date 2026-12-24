@@ -1,0 +1,32 @@
+{
+  "label": "Queue",
+  "family": "Framework",
+  "note": "Travail de fond",
+  "first": true,
+  "rows": [
+    "........................",
+    "........xxxxxxxx........",
+    "........xccooccx........",
+    "........xcyooyyx........",
+    "........xcyooyyx........",
+    "........xcyyyyyx........",
+    "........xcyyyyyx........",
+    "........xcyyyyyx........",
+    "........xxxxxxxx........",
+    ".4444444mmmmmmm88888888.",
+    ".411cc11maaccaa855cc558.",
+    ".412cc22maoccoo856cc668.",
+    ".412cc22maoccoo856cc668.",
+    ".4122222maooooo85666668.",
+    ".4122222maooooo85666668.",
+    ".4444444mmmmmmm88888888.",
+    "...DDDDDDDDDDDDDDDDDD...",
+    "..DSS44SSSS44SSSS44SSD..",
+    ".DST4NN4TT4NN4TT4NN4TSD.",
+    ".DST4224TT4224TT4224TTD.",
+    ".DST4NN4TT4NN4TT4NN4TTD.",
+    "..DST44TTTT44TTTT44TTD..",
+    "...DDDDDDDDDDDDDDDDDD...",
+    "........................"
+  ]
+}

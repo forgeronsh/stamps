@@ -1,0 +1,32 @@
+{
+  "label": "Observability",
+  "family": "Framework",
+  "note": "Ce que fait l’app, et à quelle vitesse",
+  "first": true,
+  "rows": [
+    "........................",
+    "........................",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    "DWWWWWWWWWWWWWWWWWWWWWWD",
+    "DWDDDDDDDDDDDDDDDDDDDDSD",
+    "DWDNNNNNNNNNNNNNNNNNNDSD",
+    "DWDNNNNNNyNNNNNNNNNNNDSD",
+    "DWD4N4N4ooo4N4N4N4N4NDSD",
+    "DWDNNNNNoNoNNNNNNNNNNDSD",
+    "DWDNNNNNoNoNNNoNNNNNNDSD",
+    "DWD4N4Noo4ooNoooN4N4NDSD",
+    "DWDoooooNNNoNoNNooooyDSD",
+    "DWDNNNNNNNNoNoNNNNNNNDSD",
+    "DWD4N4N4N4NoooN4N4N4NDSD",
+    "DWDNNNNNNNNNyNNNNNNNNDSD",
+    "DWDNNNNNNNNNNNNNNNNNNDSD",
+    "DWDDDDDDDDDDDDDDDDDDDDSD",
+    "DWSSSSSSSSSSSSSSSSSSSSSD",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    ".........TTTTTT.........",
+    ".........TTTTTT.........",
+    "......DDDDDDDDDDDD......",
+    "......DDDDDDDDDDDD......",
+    "........................"
+  ]
+}

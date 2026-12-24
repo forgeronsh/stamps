@@ -1,0 +1,32 @@
+{
+  "label": "Backups",
+  "family": "Forgeron Cloud",
+  "note": "Une copie chaque nuit",
+  "first": true,
+  "rows": [
+    "........................",
+    "..4444444444444444444...",
+    ".422224WWWWWWWWWW4224...",
+    ".423334WSSSSS444S433344.",
+    ".423334WSSSSS444S433334.",
+    ".423334WSSSSS444S433334.",
+    ".423334WSSSSS444S433334.",
+    ".423334WSSSSSSSSS433334.",
+    ".4233344444444444433334.",
+    ".4233333333333333333334.",
+    ".4233333333333333333334.",
+    ".4233333333333333333334.",
+    ".4234444444444444444334.",
+    ".4234cccccccccccccc4334.",
+    ".4234cccccccccccccc4334.",
+    ".4234ccoooooooooocc4334.",
+    ".4234cccccccccccccc4334.",
+    ".4234ccoooooooooocc4334.",
+    ".4234cccccccccccccc4334.",
+    ".4234ccoooooocccccc4334.",
+    ".4234cccccccccccccc4334.",
+    ".4234cccccccccccccc4334.",
+    "..44444444444444444444..",
+    "........................"
+  ]
+}

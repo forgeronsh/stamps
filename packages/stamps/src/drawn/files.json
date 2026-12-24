@@ -1,0 +1,32 @@
+{
+  "label": "Files",
+  "family": "Framework",
+  "note": "Documents",
+  "first": true,
+  "rows": [
+    "........................",
+    "........................",
+    ".....TTTTTTTTTTTTTT.....",
+    "...xxTWWWWWWWWWWWWT.....",
+    "..xaaTWWWWWWWWWWWWT.....",
+    "..xaaTW22222222WWWT.....",
+    "..xxxTWWWWWWWWWWWWTxx...",
+    "..xaaTW2222222222WTaax..",
+    "..xaaTWWWWWWWWWWWWTaax..",
+    "..xaaTW222222WWWWWTaax..",
+    "..xaaTWWWWWWWWWWWWTaax..",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    ".xccccccccccccccccccccx.",
+    ".xcyyyyyyyyyyyyyyyyyyax.",
+    ".xcyyyyyyyyyyyyyyyyyyax.",
+    ".xcyyyyyyyyyyyyyyyyyyax.",
+    ".xcyyyyyyooooooyyyyyyax.",
+    ".xcyyyyyyooooooyyyyyyax.",
+    ".xcyyyyyyyyyyyyyyyyyyax.",
+    ".xcyyyyyyyyyyyyyyyyyyax.",
+    ".xcaaaaaaaaaaaaaaaaaaax.",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    "........................",
+    "........................"
+  ]
+}

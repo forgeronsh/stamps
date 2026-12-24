@@ -1,0 +1,32 @@
+{
+  "label": "Blocks",
+  "family": "Framework",
+  "note": "Des morceaux qui s’assemblent",
+  "first": false,
+  "rows": [
+    "........................",
+    ".mmmmmmmmmmm44444444444.",
+    ".maaaaaaaaam41111111114.",
+    ".maooooooorm41222222234.",
+    ".maooooooorm44122222234.",
+    ".maooooooooamm412222234.",
+    ".maoooooooooaam41222234.",
+    ".maooorroooorrm41222234.",
+    ".maoormmaoormm412222234.",
+    ".maormxxmarm44122222234.",
+    ".marmxccxmam41322223334.",
+    ".mmmmxcaxmmm44412234444.",
+    ".xxxxcyycxxx88841348888.",
+    ".xcccyyyyccx85841348558.",
+    ".xcyyyyyyaxx85584485678.",
+    ".xcyyyyyax8856658856678.",
+    ".xcyyyyax85566665566678.",
+    ".xcyyyyax85766666666678.",
+    ".xcyyyyycx8856666666678.",
+    ".xcyyyyyycxx85666666678.",
+    ".xcyyyyyyycx85666666678.",
+    ".xcaaaaaaaax85777777778.",
+    ".xxxxxxxxxxx88888888888.",
+    "........................"
+  ]
+}

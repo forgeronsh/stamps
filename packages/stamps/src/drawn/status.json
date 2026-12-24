@@ -1,0 +1,32 @@
+{
+  "label": "Status",
+  "family": "Forgeron Cloud",
+  "note": "Tout va bien, ou pas",
+  "first": false,
+  "rows": [
+    ".......NNNNNNNNNN.......",
+    "......NTTTTTTTTTTN......",
+    ".....NTDDDmmmmDDDTN.....",
+    "..NNNNTDDmaaaamDDDNNNN..",
+    "..NNNNTDDmaooomDDDNNNN..",
+    "..NNNNTDDmaooomDDDNNNN..",
+    ".....NTDDDmmmmDDDDN.....",
+    ".....NTDDDDDDDDDDDN.....",
+    ".....NTDDDxxxxDDDDN.....",
+    "..NNNNTDDxccccxDDDNNNN..",
+    "..NNNNTDDxcyyyxDDDNNNN..",
+    "..NNNNTDDxcyyyxDDDNNNN..",
+    ".....NTDDDxxxxDDDDN.....",
+    ".....NTDDDDDDDDDDDN.....",
+    ".....NTDDD8888DDDDN.....",
+    ".....NTDD855558DDDN.....",
+    ".....NTDD856668DDDN.....",
+    ".....NTDD856668DDDN.....",
+    ".....NTDDD8888DDDDN.....",
+    "......NTDDDDDDDDDN......",
+    ".......NNNNNNNNNN.......",
+    "..........DDDD..........",
+    "..........DDDD..........",
+    "..........DDDD.........."
+  ]
+}

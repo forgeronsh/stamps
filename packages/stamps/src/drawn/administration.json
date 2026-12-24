@@ -1,0 +1,32 @@
+{
+  "label": "Administration",
+  "family": "Forgeron Cloud",
+  "note": "Les réglages de l’Organization",
+  "first": true,
+  "rows": [
+    "........................",
+    "...NNNNNNNNNNNNNNNNNN...",
+    "..NTTTTTTTTTTTTTTTTTTN..",
+    ".NTDDDDDDDDDDDDDDDDDDTN.",
+    ".NTDDNNDDDDNNDDDDNNDDDN.",
+    ".NTDDNNDDDxxxxDDDNNDDDN.",
+    ".NTDDNNDDDxccxDDDNNDDDN.",
+    ".NTDDNNDDDxyyxDDDNNDDDN.",
+    ".NTDDNNDDDxxxxDDDNNDDDN.",
+    ".NTDDNNDDDDNNDDDDNNDDDN.",
+    ".NTDDNNDDDDNNDDD4444DDN.",
+    ".NTDDNNDDDDNNDDD4cc4DDN.",
+    ".NTDDNNDDDDNNDDD4224DDN.",
+    ".NTDmmmmDDDNNDDD4444DDN.",
+    ".NTDmccmDDDNNDDDDNNDDDN.",
+    ".NTDmoomDDDNNDDDDNNDDDN.",
+    ".NTDmmmmDDDNNDDDDNNDDDN.",
+    ".NTDDNNDDDDNNDDDDNNDDDN.",
+    ".NTDDNNDDDDNNDDDDNNDDDN.",
+    ".NTDDNNDDDDNNDDDDNNDDDN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    "..NTDDDDDDDDDDDDDDDDDN..",
+    "...NNNNNNNNNNNNNNNNNN...",
+    "........................"
+  ]
+}

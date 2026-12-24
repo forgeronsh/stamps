@@ -1,0 +1,32 @@
+{
+  "label": "Helpdesk",
+  "family": "Apps",
+  "note": "Le support",
+  "first": true,
+  "rows": [
+    "........................",
+    "........TTTTTTTT........",
+    "......rrWWWWWWWWrr......",
+    ".....rooWWWWWWWWoor.....",
+    "....roaaoWWWWWWoaaor....",
+    "...roaaooWWWWWWooaaor...",
+    "..roaaooooTTTTooooaaor..",
+    "..roaoooor....rooooaor..",
+    ".TWWoooor......rooooWWT.",
+    ".TWWWWor........roWWWWT.",
+    ".TWWWWT..........TWWWWT.",
+    ".TWWWWT..........TWWWWT.",
+    ".TWWWWT..........TWWWWT.",
+    ".TWWWWT..........TWWWWT.",
+    ".TWWWWor........roWWWWT.",
+    ".TWWoooor......rooooWWT.",
+    "..roooooor....roooooor..",
+    "..roooooooTTTTooooooor..",
+    "...roooooWWWWWWooooor...",
+    "....rooooWWWWWWoooor....",
+    ".....rooWWWWWWWWoor.....",
+    "......rrWWWWWWWWrr......",
+    "........TTTTTTTT........",
+    "........................"
+  ]
+}

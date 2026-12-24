@@ -1,0 +1,32 @@
+{
+  "label": "Incident",
+  "family": "Forgeron Cloud",
+  "note": "Quelque chose a lâché",
+  "first": true,
+  "rows": [
+    "...........aa...........",
+    "...........aa...........",
+    "...a.......aa.......a...",
+    "....a..............a....",
+    ".....a............a.....",
+    ".........mmmmmm.........",
+    "........maaaaaam........",
+    ".......maooooooam.......",
+    "......maooooooooam......",
+    "......maccoooooorm......",
+    "aaa..maoccoooooooam..aaa",
+    ".....maoccooooooorm.....",
+    ".....maoccooyyooorm.....",
+    ".....maoccooyyooorm.....",
+    ".....maoccooyyooorm.....",
+    ".....maoccooyyooorm.....",
+    ".....maoooooooooorm.....",
+    ".....marroooooorrrm.....",
+    "...NNNNNNNNNNNNNNNNNN...",
+    "..NTTTTTTTTTTTTTTTTTTN..",
+    "..NTDDDDDDDDDDDDDDDDDN..",
+    "..NTDDDDDDDDDDDDDDDDDN..",
+    "...NNNNNNNNNNNNNNNNNN...",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Tasks",
+  "family": "Apps",
+  "note": "Le travail en cours",
+  "first": true,
+  "rows": [
+    "........................",
+    ".........xxxxxx.........",
+    "........xyyyyyyx........",
+    "....zzzzxyaaaaaxzzzz....",
+    "...zwwwwxyaaaaaxwwwwz...",
+    "...zwSSSSxxxxxxSSSSxz...",
+    "...zwSWWWWWWWWWWWWSxz...",
+    "...zwSWWWW7WWWWWWWSxz...",
+    "...zwSW7W7WW22222WSxz...",
+    "...zwSWW7WWWWWWWWWSxz...",
+    "...zwSWWWWWWWWWWWWSxz...",
+    "...zwSWWWW7WWWWWWWSxz...",
+    "...zwSW7W7WW22222WSxz...",
+    "...zwSWW7WWWWWWWWWSxz...",
+    "...zwSWWWWWWWWWWWWSxz...",
+    "...zwSWoooWWWWWWWWSxz...",
+    "...zwSWoWoWWoooooWSxz...",
+    "...zwSWoooWWWWWWWWSxz...",
+    "...zwSWWWWWWWWWWWWSxz...",
+    "...zwSWWWWWWWWWWWWSxz...",
+    "...zwSSSSSSSSSSSSSSxz...",
+    "...zwxxxxxxxxxxxxxxxz...",
+    "....zzzzzzzzzzzzzzzz....",
+    "........................"
+  ]
+}

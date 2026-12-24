@@ -1,0 +1,32 @@
+{
+  "label": "Access",
+  "family": "Trust",
+  "note": "Rôles et permissions",
+  "first": true,
+  "rows": [
+    "........................",
+    "...........xxxxxxx......",
+    "..........xyyyyyyyx.....",
+    ".........xyaaaaaaayx....",
+    "........xyaaaaxxxaayx...",
+    "........xyaaax...xaox...",
+    "........xyaaax...Daox...",
+    "........xyaaax...xDox...",
+    "........xyaaaaxxxaaDx...",
+    "........xyaaaaaaaaaoD...",
+    "........xyaaaaaaaaaoD...",
+    ".........xyaaaaaaaoDD...",
+    ".........xxyooooooxD....",
+    "........xyaxxxxx444444..",
+    ".......xyaaax..411NN114.",
+    "......xyaaax...41222224.",
+    ".....xyaaxx....41222224.",
+    "....xyaaaxx....41WWWW24.",
+    "...xyaaaxaax...41222224.",
+    "..xyaxxx.xx....41WWW224.",
+    ".xyaxaax.......41222224.",
+    ".xyaaxaax......41222224.",
+    ".xyaayxx........444444..",
+    ".xxxxxx................."
+  ]
+}

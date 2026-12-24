@@ -1,0 +1,32 @@
+{
+  "label": "Server",
+  "family": "Forgeron Cloud",
+  "note": "Là où ça tourne",
+  "first": false,
+  "rows": [
+    "........................",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    ".NTTTTTTTTTTTTTTTTTTTTN.",
+    ".NTDDDDDDDDDNDNDNDNDDDN.",
+    ".NTD66DoDDDDNDNDNDNDDDN.",
+    ".NTDDDDDDDDDNDNDNDNDDDN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    ".NTTTTTTTTTTTTTTTTTTTTN.",
+    ".NTDDDDDDDDDNDNDNDNDDDN.",
+    ".NTDyyDoDDDDNDNDNDNDDDN.",
+    ".NTDDDDDDDDDNDNDNDNDDDN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    ".NTTTTTTTTTTTTTTTTTTTTN.",
+    ".NTDDDDDDDDDNDNDNDNDDDN.",
+    ".NTD66DoDDDDNDNDNDNDDDN.",
+    ".NTDDDDDDDDDNDNDNDNDDDN.",
+    ".NTDDDDDDDDDDDDDDDDDDDN.",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    "...NNN............NNN...",
+    "...NNN............NNN..."
+  ]
+}

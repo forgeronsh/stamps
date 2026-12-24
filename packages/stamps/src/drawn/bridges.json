@@ -1,0 +1,32 @@
+{
+  "label": "Bridges",
+  "family": "Framework",
+  "note": "Les apps se parlent",
+  "first": true,
+  "rows": [
+    "........................",
+    "....rrr..........rrr....",
+    "....ror..........ror....",
+    "....ror..........ror....",
+    "....ror..........ror....",
+    "....ror..........ror....",
+    "....ror..........ror....",
+    "...rror..........rorr...",
+    "....rorr........rrora...",
+    "..r.ror.r......rarorar..",
+    "..a.ror.a.......arora...",
+    ".ra.ror.ar....r.arora.r.",
+    "r.a.ror.a.rrrra.arora.ar",
+    "a.a.ror.a.a.a.a.arora.a.",
+    "aaaaaaaaaaaaaaaaaaaaaaaa",
+    "oooooooooooooooooooooooo",
+    "mmmmmmmmmmmmmmmmmmmmmmmm",
+    "....ror..........ror....",
+    "2222ror2222222222ror2222",
+    "1122ror1222111222ror2221",
+    "2222ror2222222222ror2222",
+    "2221rrr2211122211rrr2111",
+    "223332233322333223332233",
+    "333333333333333333333333"
+  ]
+}

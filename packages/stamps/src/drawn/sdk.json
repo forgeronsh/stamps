@@ -1,0 +1,32 @@
+{
+  "label": "SDK",
+  "family": "Framework",
+  "note": "La boîte à outils",
+  "first": false,
+  "rows": [
+    "..........xx............",
+    "...4444..xccx.DDDDDDDD..",
+    "...4114..xcyx.DSSSSSSD..",
+    "...4124..xcyx.DSTTTTTD..",
+    "...4144..xcyx.DDDDDDDD..",
+    "...4124...xx.....xx.....",
+    "...4144...ST.....xx.....",
+    "...4124...ST.....xx.....",
+    "...4144...ST.....xx.....",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    ".maaaaaaaaaaaaaaaaaaaam.",
+    ".maoooooooooooooooooorm.",
+    ".maooooooxxxxxxoooooorm.",
+    ".marrrrrrxccccxrrrrrrrm.",
+    ".mmmmmmmmxcmmyxmmmmmmmm.",
+    ".moooooooxcyyyxooooooom.",
+    ".morrrrrrxcyyyxrrrrrrrm.",
+    ".moraaarrxxxxxxrraaarrm.",
+    ".morrrrrrrrrrrrrrrrrrrm.",
+    ".morrrrrrrrrrrrrrrrrrrm.",
+    ".mormrrrrrrrrrrrrrrmrrm.",
+    ".morrrrrrrrrrrrrrrrrrrm.",
+    ".mmmmmmmmmmmmmmmmmmmmmm.",
+    "........................"
+  ]
+}
