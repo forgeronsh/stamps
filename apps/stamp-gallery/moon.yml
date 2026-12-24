@@ -7,7 +7,8 @@ tasks:
     preset: server
   build:
     command: astro build
-    inputs: ["src/**/*", "public/**/*", "astro.config.ts", "package.json"]
+    inputs:
+      ["src/**/*", "public/**/*", "astro.config.ts", "package.json", "/packages/stamps/src/**/*"]
     outputs: ["dist"]
 
   # `tsc` does not read `.astro` files: `astro check` type-checks them along with the TypeScript, after
@@ -15,4 +16,12 @@ tasks:
   # failed). A script, not a command: moon adds `--noEmit` to a typecheck command's arguments.
   typecheck:
     script: astro check
-    inputs: ["src/**/*", "public/**/*", "tsconfig.json", "astro.config.ts", "package.json"]
+    inputs:
+      [
+        "src/**/*",
+        "public/**/*",
+        "tsconfig.json",
+        "astro.config.ts",
+        "package.json",
+        "/packages/stamps/src/**/*",
+      ]
