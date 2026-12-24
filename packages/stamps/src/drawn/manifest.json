@@ -1,0 +1,32 @@
+{
+  "label": "Manifest",
+  "family": "Framework",
+  "note": "Ce que l’app déclare",
+  "first": false,
+  "rows": [
+    "........................",
+    "..xxxxxxxxxxxxxxxxxx....",
+    ".xccccccccccccccccccx...",
+    ".xcpppppppppppppppppx...",
+    "..xxxxxxxxxxxxxxxxxx....",
+    "....xccccccccccccpx.....",
+    "....xccccccccccccpx.....",
+    "....xccxxxxxxxxccpx.....",
+    "....xccccccccccccpx.....",
+    "....xccxxxxxxccccpx.....",
+    "....xccccccccccccpx.....",
+    "....xccxxxxxxxxxcpx.....",
+    "....xccccccccccccpx.....",
+    "....xccccccccrrrcpx.....",
+    "....xcccccccrooorpx.....",
+    "....xcccccccrooorpx.....",
+    "....xcccccccrooorpx.....",
+    "....xccccccccrrrcpx.....",
+    "....xxxxxxxxxxxxxxxxxx..",
+    "....xcccccccccccccccccx.",
+    "....xcppppppppppppppppx.",
+    "....xcppppppppppppppppx.",
+    ".....xxxxxxxxxxxxxxxxx..",
+    "........................"
+  ]
+}

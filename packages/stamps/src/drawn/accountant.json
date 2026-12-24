@@ -1,0 +1,32 @@
+{
+  "label": "Accountant",
+  "family": "People",
+  "note": "Comptabilité",
+  "first": false,
+  "rows": [
+    "........................",
+    ".......zzzzzzzzzz.......",
+    ".......zzzzzzzzzz.......",
+    "......zzzzzzzzzzzz......",
+    ".....zzzzzzzzzzzzzz.....",
+    "....zzzzzzzzzzzzzzzz....",
+    "....zzzzzzzzzzzzzzzz....",
+    "....zzzzwwwwwwwwzzzz....",
+    "....zzzmmmmwwmmmmzzz....",
+    "....zzzmWWmmmmWWmzzz....",
+    "....zzzmWWmwwmWWmzzz....",
+    "....zzzmmmmxxmmmmzzz....",
+    "....zzzwwmwwwwmwwzzz....",
+    "....zzzzwwmmmmwwzzzz....",
+    "....zzz.zwwwwwwz.zzz....",
+    "....zzz..zzzzzNNNNNNNN..",
+    "....zzz..wwwwwNTTTTTTN..",
+    ".....4444wwwwwNT5555DN..",
+    "....41111wwwwwNT5555DN..",
+    "...41222222222NTDDDDDN..",
+    "..412222222222NTWDWDoN..",
+    ".4122222222222NTDDDDDN4.",
+    ".4122222222222NTWDWDoN4.",
+    ".4444444444444NNNNNNNN4."
+  ]
+}

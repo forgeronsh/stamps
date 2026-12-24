@@ -1,0 +1,32 @@
+{
+  "label": "Bundle",
+  "family": "Framework",
+  "note": "L’app prête à partir",
+  "first": true,
+  "rows": [
+    "........................",
+    "........................",
+    ".........zzzzzz.........",
+    "........zzzzzzzz........",
+    "........zz....zz........",
+    "........zz....zz........",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    ".maaammaaaaaaaaaammaaam.",
+    ".maoommoooooooooommoorm.",
+    ".maoommoooooooooommoorm.",
+    ".maoommoommmmmmoommoorm.",
+    ".maooyyoomccccmooyyoorm.",
+    ".maooyyoomc33cmooyyoorm.",
+    ".maooyyoomc33cmooyyoorm.",
+    ".maoommoomccccmoommoorm.",
+    ".maoommoommmmmmoommoorm.",
+    ".maoommoooooooooommoorm.",
+    ".maoommoooooooooommoorm.",
+    ".maoommoooooooooommoorm.",
+    ".marrmmrrrrrrrrrrmmrrrm.",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    "...mmm............mmm...",
+    "...mmm............mmm...",
+    "........................"
+  ]
+}

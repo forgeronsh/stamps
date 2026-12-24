@@ -1,0 +1,32 @@
+{
+  "label": "Dentist",
+  "family": "Trades",
+  "note": "Dentiste",
+  "first": false,
+  "rows": [
+    "........................",
+    ".....................y..",
+    ".....................y..",
+    ".....444444..444444yy.yy",
+    "....4W111WW44WWWWWW4.y..",
+    "...4W1WWWWWWWWWWWWWW4y..",
+    "..4WW1WWWWWWWWWWWWWWW4..",
+    "..4WW1WWWWSSSSWWWWWWS4..",
+    "..4WW1WWWWWWWWWWWWWWS4..",
+    "..4WW1WWWWWWWWWWWWWWS4..",
+    "..4WWWWWWWWWWWWWWWWWS4..",
+    "...4WWWWWWWWWWWWWWWS4...",
+    "....4WWWWWWSSSWWWWS4....",
+    "....4WWWWWS444WWWWS4....",
+    "....4WWWWS4...4WW888888.",
+    ".....4WWWS4...4WW85WW58.",
+    ".....4WWWS4...4WW8WWWW8.",
+    ".....4WWWS4...4WW8WWWW8.",
+    ".....4WWS4....4WW85WW68.",
+    "......4WS4.....4W888888.",
+    "......4WS4.....4WS4.....",
+    "......4WS4.....4WS4.....",
+    "......4444.....444......",
+    "........................"
+  ]
+}

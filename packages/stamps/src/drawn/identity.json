@@ -1,0 +1,32 @@
+{
+  "label": "Identity",
+  "family": "Trust",
+  "note": "Qui a fait l’app",
+  "first": true,
+  "rows": [
+    ".........oooooo.........",
+    ".........oooooo.........",
+    ".........ooDDoo.........",
+    "...........DD...........",
+    "..44444444444444444444..",
+    ".433333333NNNN333333334.",
+    ".4333333333333333333334.",
+    ".4333333333333333333334.",
+    ".4WWWWWWWWWWWWWWWWWWWS4.",
+    ".4W44444444WWWWWWWWWWS4.",
+    ".4W41111114WW4444444WS4.",
+    ".4W411xx114WWWWWWWWWWS4.",
+    ".4W41xppx14WWWWWWWWWWS4.",
+    ".4W41xppx14WWTTTTTTWWS4.",
+    ".4W411pp114WWWWWWWWWWS4.",
+    ".4W41oooo14WWTTTTWWWWS4.",
+    ".4W41oooo14WWWWWWWWWWS4.",
+    ".4W41oooo14WWWWWWWWWWS4.",
+    ".4W44444444WWWWWWWWWWS4.",
+    ".4WWWWWWWWWWWWWWWWWWWS4.",
+    ".4SSSSSSSSSSSSSSSSSSSS4.",
+    "..44444444444444444444..",
+    "........................",
+    "........................"
+  ]
+}

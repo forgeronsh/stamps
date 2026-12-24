@@ -1,0 +1,32 @@
+{
+  "label": "Post office",
+  "family": "Places",
+  "note": "Poste",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "xxxxxxxxxxxxxxxxxxxxxxxx",
+    "xccccccTWWWWWWWWTccccccx",
+    "xcyyyyyWTWWrrWWTWyyyyyax",
+    "xcyyyyyWWTWrrWTWWyyyyyax",
+    "xcaaaaaTWWWWWWWWTaaaaaax",
+    "xxxxxxxxxxxxxxxxxxxxxxxx",
+    ".xWccccccccccccccccccpx.",
+    ".xWccccccccccccccccccpx.",
+    ".xW4444444cc44444ccccpx.",
+    ".xW4111114cc42224ccccpx.",
+    ".xW4122224cc42334cxxxxx.",
+    ".xW4122224cc42334xccccx.",
+    ".xW4122224cc42334xNNNNx.",
+    ".xW4122224cc42334xcyyax.",
+    ".xW4444444cc42334xcyyax.",
+    ".xWooooooocc42334xcyyax.",
+    ".xWccccccccc42334xcaaax.",
+    ".xWccccccccc42334cxxxxx.",
+    ".xWppppppppp42334ppxxpx.",
+    ".xxxxxxxxxxx44444xxxxxx.",
+    "TTTTTTTTTTTTTTTTTTTTTTTT"
+  ]
+}

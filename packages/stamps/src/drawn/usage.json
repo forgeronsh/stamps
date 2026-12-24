@@ -1,0 +1,32 @@
+{
+  "label": "Usage",
+  "family": "Forgeron Cloud",
+  "note": "Ce que tu consommes vraiment",
+  "first": true,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "................xxxx....",
+    "..............xxcxxcxx..",
+    ".............xccyxxyccx.",
+    ".............xxxcyyyxxx.",
+    ".............xyyxxxxyyx.",
+    ".............xxxxxxxxxx.",
+    "....xxxx.....xxxxxxxxxx.",
+    "..xxccccxx...xyyyyyyyyx.",
+    ".xccyyyyccx..xxxxxxxxxx.",
+    ".xxxcyyyxxx..xxxxxxxxxx.",
+    ".xyyxxxxyyx..xyyyyyyyyx.",
+    ".xxxxxxxxxx..xxxxxxxxxx.",
+    ".xxxxxxxxxx..xxxxxxxxxx.",
+    ".xyyyyyyyyx..xyyyyyyyyx.",
+    ".xxxxxxxxxx..xxxxxxxxxx.",
+    ".xxxxxxxxxx..xxxxxxxxxx.",
+    ".xyyyyyyyyx..xyyyyyyyyx.",
+    ".xxxxxxxxxx..xxxxxxxxxx.",
+    "........................"
+  ]
+}

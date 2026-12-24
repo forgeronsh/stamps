@@ -1,0 +1,32 @@
+{
+  "label": "Museum",
+  "family": "Places",
+  "note": "Musée, culture",
+  "first": false,
+  "rows": [
+    "........................",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    ".xyyyyyyyyyyyyyyyyyyyyx.",
+    ".xyxxxxxxxxxxxxxxxxxxax.",
+    ".xyx2222222222222222xax.",
+    ".xyx22WWWW22222yyy22xax.",
+    ".xyx22222222222yyy22xax.",
+    ".xyx22222222222yyy22xax.",
+    ".xyx2222272222222222xax.",
+    ".xyx2222777222222222xax.",
+    ".xyx2227777222662222xax.",
+    ".xyx2227777726666222xax.",
+    ".xyx2277777766666622xax.",
+    ".xyx2777777666666662xax.",
+    ".xyxxxxxxxxxxxxxxxxxxax.",
+    ".xyaaaaaaaaaaaaaaaaaaax.",
+    ".xxxxxxxxxxxxxxxxxxxxxx.",
+    "..........xxxx..........",
+    "...xx.....xccx.....xx...",
+    "...xrr....xxxx....rrx...",
+    "...xxrrr........rrrxx...",
+    "...xx..rrrrrrrrrr..xx...",
+    "...xx..............xx...",
+    "..xxxx............xxxx.."
+  ]
+}

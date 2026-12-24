@@ -1,0 +1,32 @@
+{
+  "label": "Keyboard",
+  "family": "Hardware",
+  "note": "Clavier",
+  "first": false,
+  "rows": [
+    ".................D......",
+    ".................D......",
+    ".................D......",
+    "............DDDDDD......",
+    "............D...........",
+    "............D...........",
+    ".NNNNNNNNNNNNNNNNNNNNNN.",
+    "NTTTTTTTTTTTTTTTTTTTTTTN",
+    "NTooDWWDWWDWWDWWDWWDWWDN",
+    "NTooDWWDWWDWWDWWDWWDWWDN",
+    "NTDDDDDDDDDDDDDDDDDDDDDN",
+    "NTWWDWWDWWDWWDWWDWWDWWDN",
+    "NTWWDWWDWWDWWDWWDWWDWWDN",
+    "NTDDDDDDDDDDDDDDDDDDDDDN",
+    "NTWWDWWDWWDWWDWWDWWDyyDN",
+    "NTWWDWWDWWDWWDWWDWWDyyDN",
+    "NTDDDDDDDDDDDDDDDDDDDDDN",
+    "NTSSSDWWWWWWWWWWWDSSSSDN",
+    "NTSSSDWWWWWWWWWWWDSSSSDN",
+    "NTDDDDDDDDDDDDDDDDDDDDDN",
+    ".NNNNNNNNNNNNNNNNNNNNNN.",
+    "........................",
+    "........................",
+    "........................"
+  ]
+}

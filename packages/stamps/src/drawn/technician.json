@@ -1,0 +1,32 @@
+{
+  "label": "Technician",
+  "family": "People",
+  "note": "Maintenance",
+  "first": false,
+  "rows": [
+    ".........xxxxxx.........",
+    ".......xxccccccxx.......",
+    ".....xxccyyccyyccxx.....",
+    ".....xcyyyyccyyyycx.....",
+    ".....xcyyyyccyyyyax.....",
+    ".....xcaaaaccaaaaax.....",
+    ".....xxxxxxccxxxxxx.....",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    "......zppppppppppz......",
+    "......zpNppppppNpz......",
+    "......zpNppppppNpz......",
+    "......zppppwwppppz......",
+    "......zppmppppmppz......",
+    ".......zppmmmmppz.......",
+    "........zppppppz........",
+    ".........zzzzzz.........",
+    ".........pppppp.........",
+    ".....4444pppppp4444.....",
+    "....42oo2pppppp2oo24....",
+    "...423oo33333333oo324...",
+    "..4233oooooooooooo3324..",
+    ".42333oooommmmoooo33324.",
+    ".42333oooommmmoooo33334.",
+    ".44444oooooooooooo44444."
+  ]
+}

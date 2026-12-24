@@ -1,0 +1,32 @@
+{
+  "label": "Phone",
+  "family": "Hardware",
+  "note": "Téléphone",
+  "first": false,
+  "rows": [
+    ".......NNNNNNNNNN.......",
+    "......NTTTNNNNTTTN......",
+    ".....NTDDDDDDDDDDTN.....",
+    ".....NTNNNNNNNNNNDN.....",
+    ".....NTN11111111NDN.....",
+    ".....NTNoo2yy2WWNDN.....",
+    ".....NTNoo2yy2WWNDN.....",
+    ".....NTN12222222NDN.....",
+    ".....NTN662jj2WWNDN.....",
+    ".....NTN662jj2WWNDN.....",
+    ".....NTN12222222NDN.....",
+    ".....NTNrr2yy222NDN.....",
+    ".....NTNrr2yy222NDN.....",
+    ".....NTN12222222NDN.....",
+    ".....NTN12222222NDN.....",
+    ".....NTNWWWWWWWWNDN.....",
+    ".....NTNWWWWWWWWNDN.....",
+    ".....NTN12222222NDN.....",
+    ".....NTNNNNNNNNNNDN.....",
+    ".....NTDDDDDDDDDDDN.....",
+    ".....NTDDDSSSSDDDDN.....",
+    ".....NTDDDSSSSDDDDN.....",
+    "......NTDDDDDDDDDN......",
+    ".......NNNNNNNNNN......."
+  ]
+}

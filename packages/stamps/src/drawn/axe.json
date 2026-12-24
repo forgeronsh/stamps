@@ -1,0 +1,32 @@
+{
+  "label": "Axe",
+  "family": "Tools",
+  "note": "Hache",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........DDDmm....z......",
+    "......DDWWWmamm.zwz.....",
+    "...DDDWWSSSmaaammz......",
+    "...WWWSSSSSmaoyyamm.....",
+    "...WWSSSSSSmaoyyoaamm...",
+    "...WWSSSSSSmaooooooam...",
+    "...WWSSSSSmmaroooorm....",
+    "..DWSSSSSSSSmmaroorm....",
+    "...WWSSSSSSSTDmmarm.....",
+    "...DWSSSSSSTDz..mmm.....",
+    "....WWSSSSTDz...........",
+    "....DWTTTTTD............",
+    "....DDDDDDDz............",
+    "........zwz.............",
+    ".......zwz..............",
+    ".......zwz..............",
+    "......zwz...............",
+    ".....zwz................",
+    "...33zwz................",
+    "...3333.................",
+    "..33333.................",
+    "....333................."
+  ]
+}

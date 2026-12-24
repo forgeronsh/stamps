@@ -1,0 +1,32 @@
+{
+  "label": "Watch",
+  "family": "Hardware",
+  "note": "Montre",
+  "first": false,
+  "rows": [
+    ".......mmmmmmmmmm.......",
+    ".......maaaaaaaam.......",
+    ".......maooooooom.......",
+    ".......maooooooom.......",
+    ".......maooooooom.......",
+    "......NNNNNNNNNNN.......",
+    ".....NTTTTTTTTTTTN......",
+    "....NTDNNNNNNNNNDTN.....",
+    "....NTNNNNWoWWNNNDN.....",
+    "....NTNNNWW3WWWNNDNTT...",
+    "....NTNNWWW3WWWWNDNTT...",
+    "....NTNNoWW3WWWoNDNTT...",
+    "....NTNNWWW333WWNDNTT...",
+    "....NTNNWWWWWWWWNDN.....",
+    "....NTNNNWWWWWWNNDN.....",
+    "....NTNNNNWoWWNNNDN.....",
+    "....NTDNNNNNNNNNDDN.....",
+    ".....NTDDDDDDDDDDN......",
+    "......NNNNNNNNNNN.......",
+    ".......maoooooorm.......",
+    ".......maoooooorm.......",
+    ".......maoooooorm.......",
+    ".......marrrrrrrm.......",
+    ".......mmmmmmmmmm......."
+  ]
+}

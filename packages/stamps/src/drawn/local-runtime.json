@@ -1,0 +1,32 @@
+{
+  "label": "Local Runtime",
+  "family": "Framework",
+  "note": "Sur ta machine",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "....DDDDDDDDDDDDDDDD....",
+    "...DWWWWWWWWWWWWWWWWD...",
+    "...DWDDDDDDDDDDDDDDSD...",
+    "...DWDNNNNNNNNNNNNDSD...",
+    "...DWDNNNNNNoNNNNNDSD...",
+    "...DWDNNNNNooNNNNNDSD...",
+    "...DWDNNNNNoooNNNNDSD...",
+    "...DWDNNNoNooooNNNDSD...",
+    "...DWDNNooNoyooNNNDSD...",
+    "...DWDNNooooyyooNNDSD...",
+    "...DWDNNooyyyyooNNDSD...",
+    "...DWDNNNooyyooNNNDSD...",
+    "...DWDDDDDDDDDDDDDDSD...",
+    "...DWSSSSSSSSSSSSSSSD...",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    "DWWWWWWWWTTTTTTWWWWWWWWD",
+    "DWSSSSSSSSSSSSSSSSSSSSTD",
+    "DWTTTTTTTTTTTTTTTTTTTTTD",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    "........................",
+    "........................"
+  ]
+}

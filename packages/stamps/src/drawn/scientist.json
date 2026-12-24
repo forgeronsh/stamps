@@ -1,0 +1,32 @@
+{
+  "label": "Scientist",
+  "family": "People",
+  "note": "Recherche",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........NNNNNNNN........",
+    ".......NNNNNNNNNN.......",
+    ".....NNNNNNNNNNNNNN.....",
+    ".....NNNNNNNNNNNNNN.....",
+    ".....NNNNNNNNNNNNNN.....",
+    ".....NNNwwwwwwwwNNN.....",
+    ".....NN3333333333NN.....",
+    "....3331N111111N1333....",
+    "......31N111111N13......",
+    "......z3333333333z......",
+    "......zwwmwwwwmwwz......",
+    ".......zwwmmmmwwz.TTT...",
+    "........zwwwwwwz..DDD...",
+    ".........zzzzzz...D11D..",
+    ".........wwwwww...D11D..",
+    ".....TTT33333333TD1111D.",
+    "....TWWWW333333WWD1111D.",
+    "...TWWWWWW3333WWW66666D.",
+    "..TWWWWWWWW33WWWD666666D",
+    ".TWWWWWWWWWWWWWWD666666D",
+    ".TWWWWWWWWWWWWWD1666666D",
+    ".TTTTTTTTTTTTTTTDDDDDDDD"
+  ]
+}

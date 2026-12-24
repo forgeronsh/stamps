@@ -1,0 +1,32 @@
+{
+  "label": "Laptop",
+  "family": "Hardware",
+  "note": "Ordinateur portable",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "....NNNNNNNNNNNNNNNN....",
+    "...NTTTTTTTTTTTTTTTTN...",
+    "...NTNNNNNNNNNNNNNNDN...",
+    "...NTN222222222222NDN...",
+    "...NTN2WWWWWW33333NDN...",
+    "...NTN233333333333NDN...",
+    "...NTN211111111133NDN...",
+    "...NTN233333333333NDN...",
+    "...NTN2111113xxxx3NDN...",
+    "...NTN2333333xyyx3NDN...",
+    "...NTN2333333xxxx3NDN...",
+    "...NTN233333333333NDN...",
+    "...NTNNNNNNNNNNNNNNDN...",
+    "...NTDDDDDDDDDDDDDDDN...",
+    "....NNNNNNNNNNNNNNNN....",
+    "..DDDDDDDDDDDDDDDDDDDD..",
+    "..DWDDDDDDDDDDDDDDDDWWD.",
+    "..DWSSSSSSSSSSSSSSSSSSD.",
+    ".DWSSSSSSTTTTTTSSSSSSSWD",
+    ".DDDDDDDDDDDDDDDDDDDDDDD",
+    "........................",
+    "........................"
+  ]
+}

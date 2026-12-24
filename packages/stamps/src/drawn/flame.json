@@ -1,0 +1,32 @@
+{
+  "label": "Flame",
+  "family": "The forge",
+  "note": "Énergie, démarrage",
+  "first": true,
+  "rows": [
+    "...........r............",
+    "...........rr...........",
+    "...........ror..........",
+    "...........ror..........",
+    "...........roor.........",
+    "..........roooor........",
+    "..........rooooor.......",
+    ".........rooaoooor......",
+    ".........rooaaoooor.r...",
+    ".....r..roooaaaoooorr...",
+    "....rr.roooaaaaoooooor..",
+    "....rorooooaaaaaooooor..",
+    "...rooooooaaaaaaaoooor..",
+    "..roooooooaayaaaaaooor..",
+    "..rooooooaaayyaaaaooor..",
+    "..roooaaaaaayyyaaaooor..",
+    "..roooaaaaayyyyaaaooor..",
+    "..roooaaayyyyyyyaaooor..",
+    "...rooaaayyycyyyaaooor..",
+    "...rooaaayycccyyaaoor...",
+    "....roaayyccccyyaaoor...",
+    "....rooaayycccyaaoor....",
+    "....rrroaaycccyaorr.....",
+    ".......rrrrrrrrrr......."
+  ]
+}

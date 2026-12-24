@@ -1,0 +1,32 @@
+{
+  "label": "Traffic light",
+  "family": "Transport",
+  "note": "Circulation",
+  "first": false,
+  "rows": [
+    ".......NNNNNNNNNN.......",
+    "......NTTTTmmTTTTN......",
+    ".....NTDDDmoomDDDTN.....",
+    ".NNNNNTDDmorromDDDNNNNN.",
+    "..NDDNTDDmorrrmDDDNDDN..",
+    "...NDNTDDmorrrmDDDNDN...",
+    "....NNTDDDmormDDDDNN....",
+    ".....NTDDDDxxDDDDDN.....",
+    ".....NTDDDxyyxDDDDN.....",
+    ".NNNNNTDDxyaayxDDDNNNNN.",
+    "..NDDNTDDxyaaaxDDDNDDN..",
+    "...NDNTDDxyaaaxDDDNDN...",
+    "....NNTDDDxyaxDDDDNN....",
+    ".....NTDDDD88DDDDDN.....",
+    ".....NTDDD8558DDDDN.....",
+    ".NNNNNTDD856658DDDNNNNN.",
+    "..NDDNTDD856668DDDNDDN..",
+    "...NDNTDD856668DDDNDN...",
+    "....NNTDDD8568DDDDNN....",
+    "......NTDDD88DDDDN......",
+    ".......NNNNNNNNNN.......",
+    "..........DDDD..........",
+    "..........DDDD..........",
+    "..........DDDD.........."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Firm",
+  "family": "Trades",
+  "note": "Avocats, comptables, conseil",
+  "first": false,
+  "rows": [
+    "........................",
+    "..........mmmm..........",
+    "..........maam..........",
+    "..........maom..........",
+    "..xxxxxxxxmmmmxxxxxxxx..",
+    "..xyyyyyyyyyyyyyyyyyyx..",
+    "..xxxxxxxxxxxxxxxxxxxx..",
+    "...T.T....xyax....T.T...",
+    "...T.T....xyax....T.T...",
+    "..T...T...xyax...Txx.T..",
+    "..TTTTT...xyax...xyyxT..",
+    ".TT222TT..xyax..Txyyx.T.",
+    ".TTWWWTT..xyax..Txyyx.T.",
+    "444444444.xyax.444444444",
+    "411111114.xyax.411111114",
+    ".4122224..xyax..4122224.",
+    ".4122224..xyax..4122224.",
+    "..44444...xyax...44444..",
+    "........xxxxxxxx........",
+    ".......xyyyyyyyyx.......",
+    ".....mmmmmmmmmmmmmm.....",
+    "....maaaaaaaaaaaaaam....",
+    "....maooooooooooooom....",
+    ".....mmmmmmmmmmmmmm....."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Farmer",
+  "family": "People",
+  "note": "Agriculture",
+  "first": false,
+  "rows": [
+    "........................",
+    "......xxxxxxxxxxxx......",
+    "......xccccccccccx......",
+    "......xcyyyyyyyyax......",
+    ".....xxxxxxxxxxxxxx.....",
+    ".....xxxxxxxxxxxxxx.....",
+    "...xxxxxxxxxxxxxxxxxx...",
+    "......zppppppppppz......",
+    "......zppppppppppz......",
+    "......zpNppppppNpz......",
+    "......zpNppppppNpz......",
+    "......zppppwwppppz......",
+    "......zppmppppmppz......",
+    ".......zpxxxxxxpz.......",
+    "........zpxxxxpz........",
+    ".........zzzzzz.........",
+    ".........pppppp.........",
+    ".....mmmmppppppmmmm.....",
+    "....mo33oppppppo33om....",
+    "...mor33rrrrrrrr33rom...",
+    "..morry4444444444yrrom..",
+    ".morrr333333333333rrrom.",
+    ".morrr333333333333rrrrm.",
+    ".mmmmm333333333333mmmmm."
+  ]
+}

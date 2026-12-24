@@ -1,0 +1,32 @@
+{
+  "label": "Visitor",
+  "family": "People",
+  "note": "Visiteur",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........zzzzzzzz........",
+    ".......zxxxxxxxxz.......",
+    ".....zzxxxxxxxxxxzz.....",
+    ".....zxxxxxxxxxxxxz.....",
+    ".....zxxzzzzzzzzxxz.....",
+    ".....zxzppppppppzxz.....",
+    ".....zzzppppppppzzz.....",
+    "......zpNppppppNpz......",
+    "......zpNppppppNpz......",
+    "......zppppwwppppz......",
+    "......zppmppppmppz......",
+    ".......zppmmmmppz.......",
+    "........zppppppz........",
+    ".........zzzzzz.........",
+    ".........pppppp.........",
+    ".....xxx3pppppp3xxx.....",
+    "....xccc33pppp33cccx....",
+    "...xcyyy44444444yyycx...",
+    "..xcyyyy4oooooo4yyyycx..",
+    ".xcyyyyy4WWWWWW4yyyyycx.",
+    ".xcyyyyy4WTTTTW4yyyyyyx.",
+    ".xxxxxxx44444444xxxxxxx."
+  ]
+}

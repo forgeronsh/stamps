@@ -1,0 +1,32 @@
+{
+  "label": "Parking",
+  "family": "Places",
+  "note": "Stationnement",
+  "first": false,
+  "rows": [
+    ".444444444444...........",
+    "42222222222224..........",
+    "42333333333334..........",
+    "4233WWWWW33334..........",
+    "4233WWWWWW3334..........",
+    "4233WW333W3334..........",
+    "4233WW333W3334..........",
+    "4233WWWWWW3334..........",
+    "4233WWWWW33334..........",
+    "4233WW33333334..........",
+    "4233WW33333334..........",
+    "4233WW33333334..........",
+    "4233333333333mmmmmmm....",
+    "4233333333333maaaaaam...",
+    ".444444444444m111111m...",
+    ".....DDD....ma111111am..",
+    ".....DDD...mmmmmmmmmmmm.",
+    ".....DDD..maaaaaaaaaaaam",
+    ".....DDD..myooooooooooym",
+    ".....DDD..maoommmmmmoorm",
+    ".....DDD..marrrrrrrrrrrm",
+    ".....DDD...NNNmmmmmmNNN.",
+    ".....DDD...NNN......NNN.",
+    "....TTTTTTTTTTTTTTTTTTTT"
+  ]
+}

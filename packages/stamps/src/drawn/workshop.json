@@ -1,0 +1,32 @@
+{
+  "label": "Workshop",
+  "family": "Trades",
+  "note": "Fabrication et réparation",
+  "first": false,
+  "rows": [
+    "........................",
+    "...xxx........DDDDDD....",
+    "..xcccx......DSSSSD.....",
+    ".xcyyycx....DSTTTTD.....",
+    "..xcyxycx..DSTTTTD......",
+    "...xcyxycx.DSTTTD.......",
+    "....xcyxycDSTTTTD.......",
+    ".....xcyyaDSTTTD......DD",
+    ".....xcyaxDSTTD.....DDSD",
+    "......xcxS.DSTTTDDDDSSD.",
+    ".......x..SDSTTTSSSSTTD.",
+    "..........DSDSTTTTTTTD..",
+    ".........DSTTDSTTTTTD...",
+    "........DSTTTTDDDDDD....",
+    ".......DSTTTTDS.........",
+    "......DooTTTD..SD.......",
+    ".....DooooTD...DDD......",
+    "....DooooTD....DSSD.....",
+    "..DDooooTD......DSSD....",
+    "..DrrooTD........DSSD...",
+    ".DSNrrTD..........DSSD..",
+    "..DSNTD............DSSD.",
+    "...DDD..............DDD.",
+    "........................"
+  ]
+}

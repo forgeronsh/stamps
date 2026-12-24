@@ -1,0 +1,32 @@
+{
+  "label": "Bicycle",
+  "family": "Transport",
+  "note": "Vélo",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "...............DDDDDxx..",
+    "......zzzzz....D....xx..",
+    "......zzzzz....DD.......",
+    "........D.......D.......",
+    "........ooooooooD.......",
+    ".......ooo.....ooo......",
+    ".......ooo....oooo......",
+    "....NNNo.o....ooooNN....",
+    "..NNNSooNoo..ooNNoSNNN..",
+    ".NN..So.NNo.ooNN.oo..NN.",
+    ".N...oo..NooooN..oo...N.",
+    "NN...oo..NyyyNN..oo...NN",
+    "NSSSSoooooyNyNSSSSoSSSSN",
+    "NN...S...NyyyNN...S...NN",
+    ".N...S...N....N...S...N.",
+    ".NN..S..NN....NN..S..NN.",
+    "..NNNSNNN......NNNSNNN..",
+    "....NNN..........NNN....",
+    "........................",
+    "........................"
+  ]
+}

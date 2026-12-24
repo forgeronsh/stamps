@@ -1,0 +1,32 @@
+{
+  "label": "Cron",
+  "family": "Framework",
+  "note": "Tâches planifiées",
+  "first": true,
+  "rows": [
+    "...........xx...........",
+    "....xxx....xx....xxx....",
+    "..xxyyyxx..xx..xxyyyxx..",
+    "..xyaaayx..xx..xyaaayx..",
+    "..xyaaaaxmmmmmmxyaaaax..",
+    "..xyaaammaaaaaammaaaax..",
+    "..xyaamaaooooooaamaaax..",
+    "..xxymaoommmmmmooamaxx..",
+    "....maoomcc44ccmooam....",
+    "...maoomccc44cccmooam...",
+    "...maomcccc44ccccmorm...",
+    "...maomcccc44ccccmorm...",
+    "...mamccccc44cccccmrm...",
+    "...mamTccccrr444cTmrm...",
+    "...mamcccccrr444ccmrm...",
+    "...maomccccccccccmorm...",
+    "...maomccccccccccmorm...",
+    "...maoomccccccccmoorm...",
+    "....maoomccTTccmoorm....",
+    ".....maoommmmmmoorm.....",
+    "....44maroooooorrm44....",
+    "....444mmarrrrrmm.444...",
+    "...444...mmmmmm....44...",
+    "...44...............44.."
+  ]
+}

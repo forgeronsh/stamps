@@ -1,0 +1,32 @@
+{
+  "label": "Logistics",
+  "family": "Trades",
+  "note": "Logistique",
+  "first": false,
+  "rows": [
+    "........................",
+    ".......DD...............",
+    ".......DD..NNNNNNNNNN...",
+    ".......DD..NNNNNNNNNN...",
+    "zzyyyzzDD..NN......NN...",
+    "zpyyypzDD..NN......NN...",
+    "zpyyyxzDD..NN......NN...",
+    "zpwwwxzDD..NN......NN...",
+    "zpwwwxzDD..NN.DDDD.NN...",
+    "zpxxxxzDD..NN.DDDD.NN...",
+    "zzzzzzzDD..NNmDDDDmNN...",
+    "zzyyyzzDD.maaaaaaaaam...",
+    "zpyyypzDD.maooooooorm...",
+    "zpyyyxzDD.maooooooorm...",
+    "zpwwwxzDD.maooooooorm...",
+    "zpwwwxzDD.maooooooorm...",
+    "zpwwwxzDD.maooooooorm...",
+    "zpxxxxzDD.maNrrrrrrNm...",
+    "zzzzzzzDD.NNDNNmmNNDNN..",
+    "TTTTTTTTT.NDNDN..NDNDN..",
+    "TTTTTTTTTNDNSNDNNDNSNDN.",
+    "..........NDNNN..NDNNN..",
+    "..........NNDNN..NNDNN..",
+    "............N......N...."
+  ]
+}

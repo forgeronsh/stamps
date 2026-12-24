@@ -1,0 +1,32 @@
+{
+  "label": "Hospital",
+  "family": "Places",
+  "note": "Hôpital",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "......DDDDDDDDDDDD......",
+    "......DWWWWWWWWWSD......",
+    "......DWWWWrrWWWSD......",
+    "......DWWWWrrWWWSD......",
+    "......DWWrrrrrrWSD......",
+    "......DWWrrrrrrWSD......",
+    "......DWWWWrrWWWSD......",
+    "DDDDDDDWWWWrrWWWSDDDDDDD",
+    "DWWWWWDWWWWWWWWWSDWWWWWD",
+    "DWSSSSDWWWWWWWWWSDSSSSTD",
+    "DW222SDW22WWWW22SDS222TD",
+    "DW222SDW22WWWW22SDS222TD",
+    "DWSSSSDWWWWWWWWWSDSSSSTD",
+    "DWSSSSDWWWWWWWWWSDSSSSTD",
+    "DW222SDWW444444WSDS222TD",
+    "DW222SDWW414414WSDS222TD",
+    "DWSSSSDWW414424WSDSSSSTD",
+    "DWSSSSDWW414424WSDSSSSTD",
+    "DWSSSSDWW414424WSDSSSSTD",
+    "DWTTTTDSS414424SSDTTTTTD",
+    "DDDDDDDDD444444DDDDDDDDD",
+    "777777777777777777777777"
+  ]
+}

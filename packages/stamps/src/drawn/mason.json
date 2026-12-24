@@ -1,0 +1,32 @@
+{
+  "label": "Mason",
+  "family": "Trades",
+  "note": "Maçonnerie",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "..DDDDD.................",
+    "...DSSSDDDDDD....zzzzzz.",
+    "....DSTSSSSDDDDDzwwwwwwz",
+    "....DSTTTTTD....zwxxxxxz",
+    ".....DSTTTTD....zwxxxxxz",
+    "......DSTTD......zzzzzz.",
+    "......DSTD..............",
+    ".......DSSWWWWWWWWWSS...",
+    "........DSSSSSSSSSSSS...",
+    ".........SSSSSSSSSSSS...",
+    "rrrrrrrSrrrrrrrSrrrrrrrS",
+    "raaaaarSraaaaarSraaaaarS",
+    "rrrrrrrSrrrrrrrSrrrrrrrS",
+    "SSSSSSSSSSSSSSSSSSSSSSSS",
+    "rrrSrrrrrrrSrrrrrrrSrrrr",
+    "aarSraaaaarSraaaaarSraaa",
+    "rrrSrrrrrrrSrrrrrrrSrrrr",
+    "SSSSSSSSSSSSSSSSSSSSSSSS",
+    "rrrrrrrSrrrrrrrSrrrrrrrS",
+    "raaaaarSraaaaarSraaaaarS",
+    "rrrrrrrSrrrrrrrSrrrrrrrS",
+    "SSSSSSSSSSSSSSSSSSSSSSSS"
+  ]
+}

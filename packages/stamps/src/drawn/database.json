@@ -1,0 +1,32 @@
+{
+  "label": "Database",
+  "family": "Framework",
+  "note": "Les données",
+  "first": true,
+  "rows": [
+    "........................",
+    "........................",
+    ".......mmmmmmmmmm.......",
+    "....mmmmmyyyyyymmmmm....",
+    "...mmyyyyaaaaaayyyymm...",
+    "..myyaaaaaaaaaaaaaayym..",
+    "..mmmyaaaaaaaaaaaaammm..",
+    "..moammmmyaaaaammmmoom..",
+    "..moaaooommmmmmoooooom..",
+    "..moaaooooooooooWWWoom..",
+    "..4moooooooooooooooom4..",
+    "..42mmmoooooooooommm24..",
+    "..42122mmmmmmmmmm22224..",
+    "..42112222222222222224..",
+    "..42112222222222WWW224..",
+    "..84222222222222222248..",
+    "..86444222222222244468..",
+    "..86566444444444466668..",
+    "..86556666666666666668..",
+    "..86556666666666WWW668..",
+    "...866666666666666668...",
+    "....8886666666666888....",
+    ".......8888888888.......",
+    "........................"
+  ]
+}

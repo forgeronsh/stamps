@@ -1,0 +1,32 @@
+{
+  "label": "Customer",
+  "family": "People",
+  "note": "Client",
+  "first": false,
+  "rows": [
+    "........................",
+    ".......zzzzzzzzzz.......",
+    ".......zxxxxxxxxz.......",
+    "......zxxxxxxxxxxz......",
+    ".....zxxxxxxxxxxxxz.....",
+    "....zxxxxxxxxxxxxxxz....",
+    "....zxxxzzzzzzzzxxxz....",
+    "....zxxzppppppppzxxz....",
+    "....zxxzppppppppzxxz....",
+    "....zxxzNppppppNzxxz....",
+    "....zxzpNppppppNpzxz....",
+    "....zxzppppwwppppzxz....",
+    "....zxzppmppppmppmmmm...",
+    "....zxzzppmmmmppzmxzm...",
+    "....zxz.zppppppmmmmmmmm.",
+    "....zxz..zzzzzzmamaamam.",
+    "....zzz..ppppppmaooooom.",
+    ".....8888ppppppmaooooom.",
+    "....85555ppppppmaocccom.",
+    "...856666666666maocccom.",
+    "..8566666666666maoccoom.",
+    ".85666666666666maooooom.",
+    ".85666666666666maooooom.",
+    ".88888888888888mmmmmmmm."
+  ]
+}

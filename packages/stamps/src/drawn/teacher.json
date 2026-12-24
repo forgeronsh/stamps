@@ -1,0 +1,32 @@
+{
+  "label": "Teacher",
+  "family": "People",
+  "note": "Formation",
+  "first": false,
+  "rows": [
+    "........................",
+    ".......TTTTTTTTTT.......",
+    ".......TSSSSSSSST.......",
+    "......TSSSSSSSSSST......",
+    ".....TSSSSSSSSSSSST.....",
+    "....TSSSSSSSSSSSSSST....",
+    "....TSSSTTTTTTTTSSST....",
+    "....TSSTppppppppTSST....",
+    "....TSSxxxxppxxxxSST....",
+    "....TSSxWWxxxxWWxSST....",
+    "....TSTxWWxppxWWxTST....",
+    "....TSTxxxxwwxxxxTST....",
+    "....TSTppmppppmppTST....",
+    "....TSTzppmmmmppzTST....",
+    "....TST.zppppppz.TST....",
+    "....TST..zzzzzz..TST....",
+    "....TTT..pppppp..TTT....",
+    ".....8888pppppp8888.....",
+    "....86mmmmmmmmmmmm68....",
+    "...867maaaammaaaam768...",
+    "..8677maccommoccom7768..",
+    ".86777maooommoooom77768.",
+    ".86777maooommoooom77778.",
+    ".88888mmmmmmmmmmmm88888."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Shop",
+  "family": "Trades",
+  "note": "Boutiques",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "..............T.........",
+    ".......TT....TST........",
+    "......TWSkkkkkkST.......",
+    ".....TWWkkkkkkkkST......",
+    "....TWWkkWWWWWWkkST.....",
+    "....TWWkkWWWWWWkkWST....",
+    "...kkkkkkkkkkkkkkkkkk...",
+    "...kiiikiiiiiiiikiiiik..",
+    "...kiijkjijjjjijkjijjk..",
+    "...kiijkjijjjjijkjijjk..",
+    "...kiijkjijjjjijkjijjk..",
+    "...kiijkkkkkkkkkkjijjk..",
+    "...kiikccoocooccckijjk..",
+    "...kiikccoooooccckijjk..",
+    "...kiikccoooooccckijjk..",
+    "...kiikcccooocccckijjk..",
+    "..kijikccccoccccckijjk..",
+    "..kijikcccccccccckijjik.",
+    "..kijijkkkkkkkkkkjijjjk.",
+    "..kijijjjijjjjijjjijjjk.",
+    "..kkkkkkkkkkkkkkkkkkkkk.",
+    "........................"
+  ]
+}

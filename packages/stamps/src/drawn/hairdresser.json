@@ -1,0 +1,32 @@
+{
+  "label": "Hairdresser",
+  "family": "Trades",
+  "note": "Coiffure",
+  "first": false,
+  "rows": [
+    "...S.........T..........",
+    "..SWS.......TTT..kkkkkk.",
+    "...SS.......TT...kiiiik.",
+    "...SWS.....TT.......jjk.",
+    "....SW.....TT....kijjjk.",
+    ".....WS...TT........jjk.",
+    ".....SW...TT.....kijjjk.",
+    "......SS.TT.........jjk.",
+    "......SWDTT......kijjjk.",
+    ".......SDT..........jjk.",
+    ".......TWS.......kijjjk.",
+    ".......TTW..........jjk.",
+    "......TT.WS......kijjjk.",
+    ".....TTT.SW.........jjk.",
+    ".....TT...SS.....kijjjk.",
+    "...mmmT...Smmm......jjk.",
+    "..maaam...maaam..kijjjk.",
+    ".mao.oam.mao.oam....jjk.",
+    ".ma...om.ma...om.kijjjk.",
+    ".ma...om.ma...om....jjk.",
+    ".mao.oom.mao.oom.kijjjk.",
+    "..maoom...maoom..kijjjk.",
+    "...mmm.....mmm...kkkkkk.",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Hearth",
+  "family": "The forge",
+  "note": "Le moteur qui tourne",
+  "first": false,
+  "rows": [
+    "..............mmmmmm....",
+    "..............moooom....",
+    "..............morrrm....",
+    "..............morrrm....",
+    ".SSSSSSSSSSSSSSSSSSSSSS.",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    "..moooroooooroooooroom..",
+    "..mrrrrrrrrrrrrrrrrrrm..",
+    "..mrooooorooooorooooom..",
+    "..mrooooommmmmmrooooom..",
+    "..mrrrrmmNNNoNNmmrrrrm..",
+    "..mooormNNNNoNNNmoroom..",
+    "..mooomNNNNoooNNNmroom..",
+    "..mrrrmNNNNoooNNNmrrrm..",
+    "..mroomNNNNoaooNNmooom..",
+    "..mroomNooNoaoooNmooom..",
+    "..mrrrmoooooaaooNmrrrm..",
+    "..mooomooooaaaooNmroom..",
+    "..mooomooaayyaooNmroom..",
+    "..mrrrmooaayyaooNmrrrm..",
+    "..mroomooaayyaooNmooom..",
+    ".TTTTTTTTTTTTTTTTTTTTTT.",
+    ".DDDDDDDDDDDDDDDDDDDDDD."
+  ]
+}

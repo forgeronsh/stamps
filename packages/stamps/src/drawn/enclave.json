@@ -1,0 +1,32 @@
+{
+  "label": "Enclave",
+  "family": "Trust",
+  "note": "Des données à part",
+  "first": false,
+  "rows": [
+    "............z...........",
+    "............zoooo.......",
+    "............zoooo.......",
+    ".DDDD..DDDD.zDDDD..DDDD.",
+    ".DWWD..DWWD.zDWWD..DWWD.",
+    ".DWSD..DWSD..DWSD..DWSD.",
+    ".DWSD..DWSD..DWSD..DWSD.",
+    ".DWSDDDDWSDDDDWSDDDDWSD.",
+    ".DDTTTTTTTTTTTTTTTTTTDD.",
+    "...DWSSSSSSSSSSSSSSTD...",
+    "...DWSSSSSSSTTSSSSSTD...",
+    "...DWSTTSSSSSSSSSSSTD...",
+    "...DWSSSSSSSSSSSTTSTD...",
+    "...DWSSSSSzzzzSSSSSTD...",
+    "...DWSSSSzwwwwzSSSSTD...",
+    "...DWSSSSzwxxxzSSSSTD...",
+    "...DWSSSSzwxxxzSSSSTD...",
+    "...DWTTSSzwxxxzSSTTTD...",
+    "...DWSSSSzwxxyzSSSSTD...",
+    "...DWSSSSzwxxxzSSSSTD...",
+    "...DWSSSSzwxxxzSSSSTD...",
+    "...DWTTTTzwxxxzTTTTTD...",
+    "777777777777777777777777",
+    "777777777777777777777777"
+  ]
+}

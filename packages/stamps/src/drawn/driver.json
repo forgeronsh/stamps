@@ -1,0 +1,32 @@
+{
+  "label": "Driver",
+  "family": "People",
+  "note": "Chauffeur, livreur",
+  "first": false,
+  "rows": [
+    "........................",
+    ".....44444444444444.....",
+    ".....42222WWWW22224.....",
+    ".....42333WWWW33334.....",
+    ".....42333WWWW33334.....",
+    ".....44444444444444.....",
+    ".....z4444444444444444..",
+    ".....z4444444444444444..",
+    ".....zzzwwwwwwwwzzz.....",
+    "......zwNwwwwwwNwz......",
+    "......zwNwwwwwwNwz......",
+    "......zwwwwxxwwwwz......",
+    "......zwwmwwwwmwwz......",
+    ".......zwwmmmmwwz.......",
+    "........zwwwwwwz........",
+    ".........zzzzzz.........",
+    ".........wwwzzzzzzzzzzz.",
+    ".....mmmmwwwzpppyyypppz.",
+    "....maaaawwwzpwwyyywwwz.",
+    "...maooooooozpwwyyywwwz.",
+    "..maoooooooozpwwwwwwwwz.",
+    ".maooooooooozpwwwwwwwwz.",
+    ".maooooooooozpwwwwwwwwz.",
+    ".mmmmmmmmmmmzzzzzzzzzzz."
+  ]
+}

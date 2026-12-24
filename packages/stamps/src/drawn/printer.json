@@ -1,0 +1,32 @@
+{
+  "label": "Printer",
+  "family": "Hardware",
+  "note": "Imprimante",
+  "first": false,
+  "rows": [
+    ".....TTTTTTTTTTTTTT.....",
+    ".....TWWWWWWWWWWWWT.....",
+    ".....TW22222222WWWT.....",
+    ".....TWWWWWWWWWWWWT.....",
+    ".....TW2222222222WT.....",
+    ".....TWWWWWWWWWWWWT.....",
+    ".....TWWWWWWWWWWWWT.....",
+    "..DDDDDDDDDDDDDDDDDDDD..",
+    ".DWWWWWWWWWWWWWWWWWWWWD.",
+    "DWS666SyySSSSSSSSSSSSSWD",
+    "DWS666SyySSSSSSSSSSSSSTD",
+    "DWSSSSSSSSSSSSSSSSSSSSTD",
+    "DWSSDDDDDDDDDDDDDDDDSSTD",
+    "DWSSDDDDDDDDDDDDDDDDSSTD",
+    "DWSSDDWWWWWWWWWWWWDDSSTD",
+    "DWSSSDWTTTTTTTTTTWDSSSTD",
+    "DWSSSDWWWWWWWWWWWWDSSSTD",
+    ".DWTTDWTTTTTTTTTTWDTTTD.",
+    "..DDDDWWWWWWWWWWWWDDDD..",
+    ".....DWTTTTTTWoooWD.....",
+    ".....DWWWWWWWWoooWD.....",
+    ".....DWWWWWWWWWWWWD.....",
+    ".....DDDDDDDDDDDDDD.....",
+    "........................"
+  ]
+}

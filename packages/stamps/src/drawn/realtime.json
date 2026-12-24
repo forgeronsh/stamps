@@ -1,0 +1,32 @@
+{
+  "label": "Realtime",
+  "family": "Framework",
+  "note": "En direct",
+  "first": true,
+  "rows": [
+    "............rrrrrr......",
+    "............rccccr......",
+    "...........rcyyyar......",
+    "...........rcyyar.......",
+    "...ii.....rcyyyar..ii...",
+    "...ii.....rcyyyar..ii...",
+    "..ii.jj..rcyyyar.jj.ii..",
+    "..i..jj..rcyyyar.jj..i..",
+    ".ii.jj..rcyyyyycrrrr.ii.",
+    ".ii.j...rcyyyyyycccr.ii.",
+    ".i..j..rcyyyyyyyyarj..i.",
+    ".i.jj..rcyyyyyyyar.jj.i.",
+    ".i.jj.rcyyyyyyyar..jj.i.",
+    ".i..j.rcaayyyyyar..j..i.",
+    ".ii.jrrrrrcyyyar...j.ii.",
+    ".ii.jj....rcyar...jj.ii.",
+    "..i..jj...rcar...jj..i..",
+    "..ii.jj...rcar...jj.ii..",
+    "...ii.....rcr......ii...",
+    "...ii.....rr.......ii...",
+    ".........rr.............",
+    ".........rr.............",
+    ".........r..............",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Salesperson",
+  "family": "People",
+  "note": "Commerce",
+  "first": false,
+  "rows": [
+    "........................",
+    "........DDDDDDDD........",
+    ".......DDxxxxxxDD.......",
+    ".......DaaaaaaaaD.......",
+    ".....xDaaaaaaaaaaDx.....",
+    ".....DDaaaaaaaaaaDD.....",
+    ".....DaaxxxxxxxxaaD.....",
+    "....DDaxppppppppxaDD....",
+    "....DDxxppppppppxxDD....",
+    "....DDzpNppppppNpzDD....",
+    "....DDzpNppppppNpzDD....",
+    "....DDzppppwwppppzDD....",
+    "....DDzppmppppmppzDD....",
+    "......Dzppmmmmppz.......",
+    ".......DDNpppppz........",
+    ".........zzzzzz.........",
+    ".........pppppp.........",
+    ".....mmmmWWWWWWmmmm.....",
+    "....maaaapWWWWpaaaam....",
+    "...maooooooWWoommmmmm...",
+    "..maooooooooooomccccmm..",
+    ".maoooooooooooomccccmam.",
+    ".maoooooooooooommmmmmom.",
+    ".mmmmmmmmmmmmmmmmmmmmmm."
+  ]
+}

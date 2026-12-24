@@ -1,0 +1,32 @@
+{
+  "label": "Font",
+  "family": "Labs",
+  "note": "Notre caractère",
+  "first": true,
+  "rows": [
+    "........................",
+    "..rrrrrrrrrrrrrrrrrrrr..",
+    ".raaaaaaaaaaaaaaaaaaaar.",
+    ".rao444ooooooooo444ooor.",
+    ".raa4W4aoaoaoaoa4W4aoor.",
+    ".rao444ccccccccc444ooor.",
+    ".raoooccccccccccccoooor.",
+    ".raoooccccccccccccoooor.",
+    ".raoooccccccccccccoooor.",
+    ".raoooccccrrrrrrrroooor.",
+    ".raoooccccoooooooooooor.",
+    ".raoooccccccccccoooooor.",
+    ".raoooccccccccccoooooor.",
+    ".raoooccccccccccoooooor.",
+    ".raoooccccrrrrrroooooor.",
+    ".raoooccccoooooooooooor.",
+    ".rao444cccoooooooooooor.",
+    ".rao4W4cccoooooooooooor.",
+    ".raa444rrroaoaoaoaoaoor.",
+    ".raooooooooooooooooooor.",
+    ".mmmmmmmmmmmmmmmmmmmmmm.",
+    ".mmmmmmmmmmmmmmmmmmmmmm.",
+    "..mmmmmmmmmmmmmmmmmmmm..",
+    "........................"
+  ]
+}

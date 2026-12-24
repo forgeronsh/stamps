@@ -1,0 +1,32 @@
+{
+  "label": "Ladder",
+  "family": "Tools",
+  "note": "Échelle",
+  "first": false,
+  "rows": [
+    "...mmmmmmmmmmmmmmm......",
+    "...maaaaaaaaaaaaam......",
+    "...mmmmmmmmmmmmmmm......",
+    ".....xx......xx.xx......",
+    ".....xyyyyyyyyx.xx......",
+    ".....xxxxxxxxxx..x......",
+    ".....xx......xx..x......",
+    ".....xx......xx.xxxxx...",
+    ".....yyyyyyyyyx...x.....",
+    "....xxxxxxxxxxx...x.....",
+    "....xx.......xx...xx....",
+    "....xx.......xx...xx....",
+    "....xyyyyyyyyyx.xxxxx...",
+    "....xxxxxxxxxxx....xx...",
+    "....xx.......xx....xx...",
+    "...xx........xx.....x...",
+    "...xyyyyyyyyyyx.....x...",
+    "...xxxxxxxxxxxx.xxxxxx..",
+    "...xx........xx......x..",
+    "...xx........xx......x..",
+    "...xyyyyyyyyyyx......xx.",
+    "...xxxxxxxxxxxx......xx.",
+    ".NNNNN......NNNNN...NNNN",
+    ".NNNNN......NNNNN...NNNN"
+  ]
+}

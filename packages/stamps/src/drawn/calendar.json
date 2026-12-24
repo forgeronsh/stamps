@@ -1,0 +1,32 @@
+{
+  "label": "Calendar",
+  "family": "Apps",
+  "note": "L’agenda de l’équipe",
+  "first": false,
+  "rows": [
+    ".....DDD........DDD.....",
+    ".....DDD........DDD.....",
+    ".....DDD........DDD.....",
+    "..mmmDDDmmmmmmmmDDDmmm..",
+    ".maaaDDDaaaaaaaaDDDaaam.",
+    ".maooDDDooooooooDDDooom.",
+    ".maooooooooooooooooooom.",
+    ".maooooooooooooooooooom.",
+    ".maooooooooooooooooooom.",
+    ".TmmmmmmmmmmmmmmmmmmmmT.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TWWSSSWSSSWSSSW666WWST.",
+    ".TWWSSSWSSSWSSSW666WWST.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TWWSSSWSSSWoooWSSSWWST.",
+    ".TWWSSSWSSSWoooWSSSWWST.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TWW2222222WSSSWSSSWWST.",
+    ".TWW2222222WSSSWSSSWWST.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TWWWWWWWWWWWWWWWWWWWST.",
+    ".TSSSSSSSSSSSSSSSSSSSST.",
+    "..TTTTTTTTTTTTTTTTTTTT..",
+    "........................"
+  ]
+}

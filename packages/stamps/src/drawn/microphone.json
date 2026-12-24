@@ -1,0 +1,32 @@
+{
+  "label": "Microphone",
+  "family": "Hardware",
+  "note": "Micro",
+  "first": false,
+  "rows": [
+    "..........DDDD..........",
+    ".........DWWWWD.........",
+    "........DWSSSSWD........",
+    ".......DWDSDSDSWD.......",
+    ".......DWSSSSSSTD.......",
+    ".......DWDSDSDSTD.......",
+    ".......DWSSSSSSTD.......",
+    ".......DWDSDSDSTD.......",
+    ".......DWSSSSSSTD.......",
+    "....D..oooooooooo..D....",
+    "....D..oooooooooo..D....",
+    "....D..DWSSSSSSTD..D....",
+    "....D..DTTTTTTTTD..D....",
+    "....D...TTTTTTTT...D....",
+    "....DD...TTTTTT...DD....",
+    ".....DD...DDDD...DD.....",
+    "......DD........DD......",
+    ".......DDDDDDDDDD.......",
+    "...........DD...........",
+    "...........DD...........",
+    "...........DD...........",
+    ".......DDDDDDDDDD.......",
+    "......DTTTTTTTTTTD......",
+    ".......DDDDDDDDDD......."
+  ]
+}

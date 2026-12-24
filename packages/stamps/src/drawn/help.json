@@ -1,0 +1,32 @@
+{
+  "label": "Help",
+  "family": "Moments",
+  "note": "Une lumière pour s’y retrouver",
+  "first": false,
+  "rows": [
+    "........................",
+    "........DDDDDDDD........",
+    "........DDDDDDDD........",
+    ".......DD......DD.......",
+    ".......DD......DD.......",
+    ".......NNNNNNNNNN.......",
+    "......NTTTTTTTTTTN......",
+    "......NTDDDDDDDDDN......",
+    ".....DDDDDDDDDDDDDD.....",
+    ".....DccccccccccccD.....",
+    ".....DcyyyyyoyyyyyD.....",
+    ".....DcyyyyooyyyyyD.....",
+    ".....DcyyyyoooyyyyD.....",
+    ".....DcyyoyooooyyyD.....",
+    ".....DcyooyorooyyyD.....",
+    ".....DcyoooorrooyyD.....",
+    ".....DcyoorrrrooyyD.....",
+    ".....DcyyoorrooyyyD.....",
+    ".....DcyyyyyyyyyyyD.....",
+    ".....NNNNNNNNNNNNNN.....",
+    "....NTTTTTTTTTTTTTTN....",
+    "....NTDDDDDDDDDDDDDN....",
+    ".....NNNNNNNNNNNNNN.....",
+    "........................"
+  ]
+}

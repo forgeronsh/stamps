@@ -1,0 +1,32 @@
+{
+  "label": "Stackforge",
+  "family": "Framework",
+  "note": "Le framework",
+  "first": true,
+  "rows": [
+    "........................",
+    "...........aaa..........",
+    ".........aaoooaa........",
+    ".......aaoooooooaa......",
+    ".....aaooooyyyooooaa....",
+    "...aaooooyyyyyyyooooaa..",
+    ".aaooooyyyyyyyyyyoooooaa",
+    ".rraaooooyyyyyyyooooaamm",
+    ".rrrraaooooyyyooooaammmm",
+    ".rrrrrraaoooooooaammmmmm",
+    "...rrrrrraaoooaammmmmm..",
+    "..iijrrrrrraaammmmmmjii.",
+    "..iijjjrrrrrmmmmmmjjjii.",
+    "..kkiijjjrrrmmmmjjjiikk.",
+    "..kkkkiijjjrmmjjjiikkkk.",
+    "..kkkkkkiijjjjjiikkkkkk.",
+    "...1kkkkkkiijiikkkkkk1..",
+    ".11222kkkkkkikkkkkk22211",
+    ".3311222kkkkkkkkk2221144",
+    ".333311222kkkkk222114444",
+    ".33333311222k22211444444",
+    "...3333331122211444444..",
+    ".....333333111444444....",
+    ".......33333444444......"
+  ]
+}

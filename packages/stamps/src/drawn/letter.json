@@ -1,0 +1,32 @@
+{
+  "label": "Letter",
+  "family": "Documents",
+  "note": "Courrier",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "...........xx...........",
+    "...TTTTTTTTTTTTTTTTTT...",
+    "...TWWWWWWWWWWWWWWWWT...",
+    "...TWWWWWWWWWWWWWWWWT...",
+    "...TWWoooooooWWWWWWWT...",
+    "...TWWWWWWWWWWWWWWWWT...",
+    "..xTWWSSSSSSSSSSSSWWTx..",
+    "xxpTWWWWWWWWWWWWWWWWTpxx",
+    "xxpTWWSSSSSSSSSSSSWWTpxx",
+    "xWxTWWWWWWWWWWWWWWWWTxWx",
+    "xWWxxWSSSSSSSSSWWWWxxWpx",
+    "xWcWWxWWWWWWWWWWWWxWWcpx",
+    "xWcccWxxwWWWWWWwxxWcccpx",
+    "xWccccWwxWWWWWWxwWccccpx",
+    "xWccccwcWxxTTxxWcwccccpx",
+    "xWcccwcccWWxxWWcccwcccpx",
+    "xWccwccccccWWccccccwccpx",
+    "xWcwccccccccccccccccwcpx",
+    "xWwccccccccccccccccccwpx",
+    "xwppppppppppppppppppppwx",
+    "xxxxxxxxxxxxxxxxxxxxxxxx",
+    "........................"
+  ]
+}

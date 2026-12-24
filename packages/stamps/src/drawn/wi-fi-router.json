@@ -1,0 +1,32 @@
+{
+  "label": "Wi-Fi router",
+  "family": "Hardware",
+  "note": "Borne Wi-Fi",
+  "first": false,
+  "rows": [
+    ".......2222222222.......",
+    "......22........22......",
+    "....22............22....",
+    "...22....333333....22...",
+    "...2....3......3....2...",
+    ".......3........3.......",
+    "......3..........3......",
+    "...........44...........",
+    "...NN.....4..4.....NN...",
+    "...NN....4....4....NN...",
+    "...NN..............NN...",
+    "...NN..............NN...",
+    "...NN..............NN...",
+    "...NN..............NN...",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    "DWWWWWWWWWWWWWWWWWWWWWSD",
+    "DWWWWWWWWWWWWWWWWWWWWWSD",
+    "DWW66WW66WWyyWWWTTTTTWSD",
+    "DWW66WW66WWyyWWWTTTTTWSD",
+    "DWWWWWWWWWWWWWWWWWWWWWSD",
+    "DSSSSSSSSSSSSSSSSSSSSSSD",
+    ".DDDDDDDDDDDDDDDDDDDDDD.",
+    "...NNN............NNN...",
+    "........................"
+  ]
+}

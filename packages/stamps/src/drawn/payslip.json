@@ -1,0 +1,32 @@
+{
+  "label": "Payslip",
+  "family": "Money",
+  "note": "Fiche de paie",
+  "first": false,
+  "rows": [
+    "..44444444444444444.....",
+    "..4WWWWWWWWWWWWWWS4.....",
+    "..4WoooooWTTTTTTTS4.....",
+    "..4WoooooWWWWWWWWS4.....",
+    "..4WoooooWTTTTTWWS4.....",
+    "..4WoooooWWWWWWWWS4.....",
+    "..4WWWWWWWWWWWWWWS4.....",
+    "..4WWWWWWWWWWWWWWS4.....",
+    "..4WSSSSSWWWWW222S4.....",
+    "..4WWWWWWWWWWWWWWS4.....",
+    "..4WSSSSSSSWWW222S4.....",
+    "..4WWWWWWWWWWWWWWS4.....",
+    "..4WSSSSWWWWWW222S4.....",
+    "..4WWWWWWWWWWWWxxxxxx...",
+    "..4W4444444444xyyyyyyx..",
+    "..4WWWWWWWWWWxyaaxxaayx.",
+    "..4W666666WWWxyaaxxaaax.",
+    "..4W666666WWWxyaaxxaaax.",
+    "..4WWWWWWWWWWxyaaxxaaax.",
+    "..4WWWWWWWWWWxyaaxxaaax.",
+    "..4WWWWWWWWWWxyaaxxaaax.",
+    "..4SSSSSSSSSSSxyaaaaax..",
+    "..4444444444444xxxxxx...",
+    "........................"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Carpenter",
+  "family": "Trades",
+  "note": "Menuiserie",
+  "first": false,
+  "rows": [
+    "........................",
+    ".................mmmm...",
+    "................maaaam..",
+    "..............Dmaooooam.",
+    "...........DDDWmao..orm.",
+    "........DDDWWWSmao..orm.",
+    "......DDWWWSSSSmao..orm.",
+    "...DDDWWSSSSSSSmao..orm.",
+    "DDDWWWSSSSSSSSSmao..orm.",
+    ".DWSSSSSSSSSSSSmaoooorm.",
+    ".DWSSSSSSSSSSDD.marrrm..",
+    ".DWSSSSSS.DD.....mmmm...",
+    ".DWSSD.DD...............",
+    ".DD.D...................",
+    "........................",
+    "zzzzzzzzzzzzzzzzzzzzzzzz",
+    "zppppppppppppppppppppppz",
+    "zpwwwwwwwwwwwwxxxxxwwwxz",
+    "zpwxxxxxxxxwwwwwwwzzzwxz",
+    "zpwwwwwwwwwwwwwwwwzzzwxz",
+    "zpwwwwwwwwwwwxxxxxxxxwxz",
+    "zpxxxxxxxxxxxxxxxxxxxxxz",
+    "zzzzzzzzzzzzzzzzzzzzzzzz",
+    "........................"
+  ]
+}

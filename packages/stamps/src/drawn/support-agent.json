@@ -1,0 +1,32 @@
+{
+  "label": "Support agent",
+  "family": "People",
+  "note": "Assistance",
+  "first": false,
+  "rows": [
+    ".......SSSSSSSSSS.......",
+    "......SSNNNNNNNNSS......",
+    "......SNNNNNNNNNNS......",
+    ".....SSNNNNNNNNNNSS.....",
+    ".....SSNNNNNNNNNNSS.....",
+    "....NSNNNNNNNNNNNNSN....",
+    "....SSNNNNNNNNNNNNSS....",
+    "..mmmmNNwwwwwwwwNNmmmm..",
+    "..maamNNwwwwwwwwNNmaam..",
+    "..maomNNNwwwwwwNNNmaom..",
+    "..maomNwNwwwwwwNwNmaom..",
+    "..maomNwwwwxxwwwwNmaom..",
+    "..mmmmNwwmwwwwmwwNmmmm..",
+    "....DNNzwwmmmmwwzNNN....",
+    "....NDD.zwwwwwwz.NNN....",
+    "....NNNDDDzzzzz..NNN....",
+    "....NNN..wwwwww..NNN....",
+    ".....8888wwwwww8888.....",
+    "....85555wwwwww55558....",
+    "...856668888888866658...",
+    "..8566668W7777W8666658..",
+    ".85666668WWWWWW86666658.",
+    ".8566666888888886666668.",
+    ".8888888888888888888888."
+  ]
+}

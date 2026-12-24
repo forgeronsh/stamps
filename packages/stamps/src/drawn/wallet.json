@@ -1,0 +1,32 @@
+{
+  "label": "Wallet",
+  "family": "Money",
+  "note": "Portefeuille",
+  "first": false,
+  "rows": [
+    "........................",
+    "....888888888888888.....",
+    "....855555555555558.....",
+    "....85444444444444444...",
+    "....85411111111111114...",
+    "....85412222222222224...",
+    "..zzzzzzzzzzzzzzzzzzz...",
+    ".zwwwwwwwwwwwwwwwwwwwz..",
+    ".zwaxaxaxaxaxaxaxaxaxz..",
+    ".zwxxxxxxxxxxxxxxxxxxz..",
+    ".zwxxxxxxxxxxxxxxxxxxz..",
+    ".zwxxxxxxxxxxxxzzzzzzzz.",
+    ".zwxxxxxxxxxxxzppppppppz",
+    ".zwxxxxxxxxxxxzpzzzwwwwz",
+    ".zwxxxxxxxxxxxzpzyzwwwwz",
+    ".zwxxxxxxxxxxxzpzzzwwwwz",
+    ".zwxxxxxxxxxxxzpwwwwwwwz",
+    ".zwxxxxxxxxxxxxzzzzzzzz.",
+    ".zwxxxxxxxxxxxxxxxxxxz..",
+    ".zwxxxxxxxxxxxxxxxxxxz..",
+    ".zwaxaxaxaxaxaxaxaxaxz..",
+    ".zwxxxxxxxxxxxxxxxxxxz..",
+    "..zzzzzzzzzzzzzzzzzzz...",
+    "........................"
+  ]
+}

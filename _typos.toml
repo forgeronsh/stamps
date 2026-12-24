@@ -1,0 +1,19 @@
+# Spelling exceptions: words that are right in this repository.
+[default.extend-identifiers]
+iy = "iy"
+
+# `\p{Nd}` (the decimal-number class) in a regular expression of the specimen.
+[default.extend-words]
+nd = "nd"
+ND = "ND"
+
+# The drawings are rows of letters, one per pixel: not words.
+[files]
+extend-exclude = [
+  "LICENSE",
+  "bun.lock",
+  "Cargo.lock",
+  "packages/stamps/src/drawn",
+  "packages/stamps/src/generated",
+  "packages/stamps/scripts/names.json",
+]

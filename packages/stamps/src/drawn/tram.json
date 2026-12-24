@@ -1,0 +1,32 @@
+{
+  "label": "Tram",
+  "family": "Transport",
+  "note": "Tramway",
+  "first": false,
+  "rows": [
+    "DDDDDDDDDDDDDDDDDDDDDDDD",
+    ".........D....D.........",
+    "..........D..D..........",
+    "...........DD...........",
+    "...xxxxxxxxxxxxxxxxxx...",
+    "..xccccccccccccccccccx..",
+    ".xcyyyyyyyyyxxxxxyyyycx.",
+    ".xc222yy222yxWxWxy222ax.",
+    ".xc222yy222yxWx1xy222ax.",
+    ".xc222yy222yxWx1xy222ax.",
+    ".xc222yy222yxWx1xy222ax.",
+    ".xc222yy222yxWx1xy222ax.",
+    ".xcyyyyyyyyyxWx1xyyyyax.",
+    ".xcyyyyyyyyyxWx1xyyyyax.",
+    ".xrrrrrrrrrrxWx1xrrrrrx.",
+    ".xrrrrrrrrrrxWx1xrrrrrx.",
+    ".xcyyyyyyyyyxWx1xyyyyax.",
+    ".xcyyyyyyyyyxWx1xyyyyax.",
+    "..xcaaaaaaaaxxxxxaaaax..",
+    "...DDDDDDDDDDDDDDDDDD...",
+    "...DDNNNDDDDDDDDNNNDD...",
+    ".....NNN........NNN.....",
+    "TTTTTTTTTTTTTTTTTTTTTTTT",
+    "........................"
+  ]
+}

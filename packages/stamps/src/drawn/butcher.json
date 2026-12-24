@@ -1,0 +1,32 @@
+{
+  "label": "Butcher",
+  "family": "Trades",
+  "note": "Boucherie",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "........................",
+    "................m.......",
+    ".............mmmommm....",
+    ".........mmmmoWWWWWom...",
+    ".......mmWWWWWWWWWWWom..",
+    ".....mmWWWWWWWWWWWWWWm..",
+    "....moWWrrrrrrrrrWWWWom.",
+    "...moWWrrrrrrrrrrrWWWm..",
+    "...mWWrrrrrrrrrrrirWWm..",
+    "..mWWrrrSSSrrrirrrrrWWm.",
+    "..mWWrrSWWWSrrrirrrrWWm.",
+    "..mWrrrSWpWSrrrrrrrrrWm.",
+    "..mWWrrSWpWSrjjjjrrrWWm.",
+    "..mWWrrSWWWSrrrrrirrWWm.",
+    "...mWWrrSSSrrrirrrrWWm..",
+    "...moWWrrrrrrrrirrWWrm..",
+    "....moiWirrrrrrrrWWrm...",
+    ".....mmWWWWWrWWWWWmm....",
+    ".......mmWWWWWWWmm......",
+    ".........mmmmmmm........",
+    "........................",
+    "........................"
+  ]
+}

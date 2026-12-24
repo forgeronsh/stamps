@@ -1,0 +1,32 @@
+{
+  "label": "Page not found",
+  "family": "Moments",
+  "note": "Une adresse qui n’existe pas",
+  "first": true,
+  "rows": [
+    "........................",
+    "..........xxxx..........",
+    "..........xaax..........",
+    ".........xxxxxx.........",
+    ".......xxyyyyyyxx.......",
+    ".....xxyyaaaaaayyxx.....",
+    "....xyyaaxxxxxxaayyx....",
+    "....xyaxxccTTccxxaox....",
+    "...xyaxccccccccccxayx...",
+    "..xyaaxccccccccocxaayx..",
+    "..xyaxcccccccoooccxaox..",
+    "..xyaxccccccooocccxaox..",
+    "..xyxcccccoooooccccxox..",
+    "..xyxTcccc3NNoccccTxox..",
+    "..xyxccccc3NNocccccxox..",
+    "..xyaxccc3333cccccxaox..",
+    "..xyaxccc333ccccccxaox..",
+    "..xyaaxc33cccccccxaaox..",
+    "...xyaxc3ccccccccxaox...",
+    "....xyaxxccTTccxxaox....",
+    "....xyoaaxxxxxxaaoox....",
+    ".....xxyoaaaaaaooxx.....",
+    ".......xxyoooooxx.......",
+    ".........xxxxxx........."
+  ]
+}

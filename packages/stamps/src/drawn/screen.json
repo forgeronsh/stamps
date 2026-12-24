@@ -1,0 +1,32 @@
+{
+  "label": "Screen",
+  "family": "Hardware",
+  "note": "Écran",
+  "first": false,
+  "rows": [
+    "........................",
+    ".NNNNNNNNNNNNNNNNNNNNNN.",
+    "NTTTTTTTTTTTTTTTTTTTTTTN",
+    "NTNNNNNNNNNNNNNNNNNNNNDN",
+    "NTN444444444444444444NDN",
+    "NTN4ooooooo4222222224NDN",
+    "NTN4ooooooo4444444444NDN",
+    "NTN4ooooooo4222222444NDN",
+    "NTN4ooooooo4444444444NDN",
+    "NTN444444444466444444NDN",
+    "NTN444466444466444466NDN",
+    "NTN4yy4664444664yy466NDN",
+    "NTN4yy4664yy4664yy466NDN",
+    "NTN4yy4664yy4664yy466NDN",
+    "NTNNNNNNNNNNNNNNNNNNNNDN",
+    "NTDDDDDDDDDDDDDDDDDDDDDN",
+    ".NNNNNNNNDDDDDDNNNNNNNN.",
+    ".........DSSSSSD........",
+    ".........DSSSSSD........",
+    ".........DSSSSSD........",
+    "......DDDDDDDDDDDD......",
+    ".....DWWWWWWWWWWWWD.....",
+    "......DDDDDDDDDDDD......",
+    "........................"
+  ]
+}

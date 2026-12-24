@@ -1,0 +1,32 @@
+{
+  "label": "Runtime",
+  "family": "Framework",
+  "note": "Ce qui fait tourner l’app",
+  "first": true,
+  "rows": [
+    "...........mm...........",
+    "..........maam..........",
+    "..........marm..........",
+    "....mmm...marm...mmm....",
+    "...maaammmaooammmaaam...",
+    "...maooaaaooooaaaoorm...",
+    "...maooooooooyyoooorm...",
+    "....maooommmmyyooorm....",
+    "....maoom444yyymoorm....",
+    "....maom444yyy44morm....",
+    ".mmmaoom444yyy44mooammm.",
+    "maaaooom44yyyyyymoooaaam",
+    "marrooom4yyyyyyymooorrrm",
+    ".mmmaoom444yyyy4moormmm.",
+    "....maom444yyy44morm....",
+    "....maoom44yy44moorm....",
+    "....maooommymmmooorm....",
+    "...maooooooooooooooam...",
+    "...maoorrroooorrroorm...",
+    "...marrmmmaoormmmarrm...",
+    "....mmm...marm...mmm....",
+    "..........marm..........",
+    "..........marm..........",
+    "...........mm..........."
+  ]
+}

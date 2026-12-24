@@ -1,0 +1,32 @@
+{
+  "label": "Desktop computer",
+  "family": "Hardware",
+  "note": "Poste fixe",
+  "first": false,
+  "rows": [
+    "........................",
+    ".DDDDDDDDDDDDDDD........",
+    "DWWWWWWWWWWWWWWSDDDDDDDD",
+    "DW8888888888888SDDWWWWWD",
+    "DW8555555555558SDDWSSSTD",
+    "DW8588888866668SDDWDDDTD",
+    "DW8566666666668SDDWSSSTD",
+    "DW8588888888668SDDWDDDTD",
+    "DW8566666666668SDDWSSSTD",
+    "DW8566666666668SDDWSSSTD",
+    "DW8566666666668SDDWSSSTD",
+    "DW8888888888888SDDWSSSTD",
+    "DWWWWWWWWWWWWWWSDDWSSSTD",
+    "DSSSSSSSSSSSSSSSDDWSSSTD",
+    ".DDDDDDDDDDDDDDD.DWSSSTD",
+    ".......TTTT......DWooSTD",
+    ".......TTTT......DWooSTD",
+    "....DDDDDDDDD....DWSSSTD",
+    "....DDDDDDDDD....DWTTTTD",
+    "..DDDDDDDDDDDDD..DDDDDDD",
+    ".DWWWWWWWWWWWWWD........",
+    ".DWDSDSDSDSDSDSD........",
+    ".DWSSSSSSSSSSSSD........",
+    "..DDDDDDDDDDDDD........."
+  ]
+}

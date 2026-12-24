@@ -1,0 +1,32 @@
+{
+  "label": "MCP",
+  "family": "Framework",
+  "note": "Brancher un assistant",
+  "first": true,
+  "rows": [
+    ".......STT....STT.......",
+    ".......STT....STT.......",
+    ".......STT....STT.......",
+    ".......STT....STT.......",
+    ".......STT....STT.......",
+    ".......STT....STT.......",
+    ".....mmmmmmmmmmmmmm.....",
+    "....myyyyyyyyyyyyyym....",
+    "....myaaaaaaaaaaaaam....",
+    ".....mmmmmmmmmmmmmm.....",
+    ".....maaaaaaaaaaaam.....",
+    ".....maooccccccoorm.....",
+    ".....maooccccccoorm.....",
+    ".....maoooooooooorm.....",
+    ".....maoooooooooorm.....",
+    "......maooooooooorm.....",
+    ".......maooooooorm......",
+    "........marrrrrrm.......",
+    ".........mmmmmmm........",
+    "...........DDD..........",
+    "..........DDDD..........",
+    "..DDDDDDDDDDD...........",
+    ".DDDDDDDDDD.............",
+    "..DDDDDDD..............."
+  ]
+}

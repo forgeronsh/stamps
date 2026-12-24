@@ -1,0 +1,32 @@
+{
+  "label": "Warehouse",
+  "family": "Places",
+  "note": "Entrepôt",
+  "first": false,
+  "rows": [
+    "........................",
+    "........................",
+    "...........oo...........",
+    ".........oooooo.........",
+    ".......ooooSSoooo.......",
+    "......ooo444444ooo......",
+    "....oooSS444444SSooo....",
+    "..ooooSSS444444SSSoooo..",
+    "ooooSSSSSSSSSSSSSSSSoooo",
+    "ooSSSSSSSSSSSSSSSSSSSSoo",
+    "DWSSSSSSSSSSSSSSSSSSSSTD",
+    "DWSDDDDDDDDDDDDDDDDDDSTD",
+    "DWSD4444zzzyzzz44444DSTD",
+    "DWSD4444zppyppz44444DSTD",
+    "DWSD4444zpwywxz44444DSTD",
+    "DWSD4444zpwwwxz44444DSTD",
+    "DWSD4444zpxxxxz44444DSTD",
+    "DWSD4zzzyzzzzzzyzzz4DSTD",
+    "DWSD4zppyppzzppyppz4DSTD",
+    "DWSD4zpwywxzzpwywxz4DSTD",
+    "DWSD4zpwwwxzzpwwwxz4DSTD",
+    "DWTD4zpxxxxzzpxxxxz4DTTD",
+    "DDDD4zzzzzzzzzzzzzz4DDDD",
+    "DDDDDDDDDDDDDDDDDDDDDDDD"
+  ]
+}

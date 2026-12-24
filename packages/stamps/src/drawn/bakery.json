@@ -1,0 +1,32 @@
+{
+  "label": "Bakery",
+  "family": "Trades",
+  "note": "Boulangerie",
+  "first": false,
+  "rows": [
+    "...........zzz..........",
+    "...zzz....zpppz....zzz..",
+    "..zpppz...zpwxz...zpppz.",
+    "..zpwxz...zpcxz...zpwxz.",
+    "..zpwxz...zcwxz...zpwxz.",
+    "...zccpz..zpwxz..zpccz..",
+    "...zpwxz..zpcxz..zpwxz..",
+    "...zpwxz..zcwxz..zpwxz..",
+    "...zpccpz.zpwxz.zpccxz..",
+    "....zpwxz.zpcxz.zpwxz...",
+    "....zpwxz.zcwxz.zpwxz...",
+    "....zpwxz.zpwxz.zpwxz...",
+    ".zzzzzzzzzzzzzzzzzzzzzz.",
+    "..zwwwwwwwwwwwwwwwwwwz..",
+    "..zwxxxxxxxxxxxxxxxxxz..",
+    "..zwxaaxxaaxxaaxxaaxxz..",
+    "...zwxxxxxxxxxxxxxxxz...",
+    "...zaaxxaaxxaaxxaaxxz...",
+    "...zwxxxxxxxxxxxxxxxz...",
+    "...zaxxaaxxaaxxaaxxaz...",
+    "....zwxxxxxxxxxxxxxz....",
+    "....zwaaxxaaxxaaxxaa....",
+    "....zzzzzzzzzzzzzzzz....",
+    "........................"
+  ]
+}

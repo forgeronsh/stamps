@@ -1,0 +1,32 @@
+{
+  "label": "Logs",
+  "family": "Forgeron Cloud",
+  "note": "Le journal de tout ce qui se passe",
+  "first": true,
+  "rows": [
+    "........................",
+    "...................77...",
+    "..................7667..",
+    ".................766667.",
+    "................z766667.",
+    "................zx7667..",
+    "................zxx77...",
+    "....zzzzzzzzzzzzzxxzzz..",
+    "...zpppppzwwwwwwzzzzwwz.",
+    "..zppxxxppzxxxxxxxxxxxz.",
+    "..zpxpppxpzzzzzzzxxxxxz.",
+    ".zppxpppxppzxxxxxxxxxxz.",
+    ".zpxpxxxpxpzxxxxxxxxxxz.",
+    ".zpxpxxxpxpzxzzzzzzzzxz.",
+    ".zppxpppxppzxxxxxxxxxxz.",
+    "..zpxpppxpzzzzzxxxxxxxz.",
+    "..zppxxxppzxxxxxxxxxxxz.",
+    "...zpppppzxxxxxxxxxxxxz.",
+    "....zzzzzzzzzzzzzzzzzz..",
+    "..NNNNNNNNNNNNNNNNNNNN..",
+    "...NDDDDDDDDDDDDDDDDDN..",
+    "...NDDDDDDDDDDDDDDDDN...",
+    "....NNNNNNNNNNNNNNNNN...",
+    "........................"
+  ]
+}

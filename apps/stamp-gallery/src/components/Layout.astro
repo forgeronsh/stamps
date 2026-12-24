@@ -1,0 +1,36 @@
+---
+import "@forgeron/ui/styles.css";
+import "@forgeron/font/fonts.css";
+import "../styles/site.css";
+import { Footer, Header, MiniFooter } from "./Frame";
+
+interface Props {
+  title: string;
+  description: string;
+  /** The catalog is a tool: full width, one-line footer. */
+  tool?: boolean;
+}
+const { title, description, tool = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" style={tool ? "--site-w: 100%" : "--site-w: 1280px"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  </head>
+  <body>
+    <a class="skip fg-btn fg-btn-sm" href="#main">Skip to content</a>
+    <Header current={tool ? "/explore" : undefined} />
+    <div id="main">
+      <slot />
+    </div>
+    {tool ? <MiniFooter /> : <Footer />}
+  </body>
+</html>

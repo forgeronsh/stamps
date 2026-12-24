@@ -1,0 +1,32 @@
+{
+  "label": "Plumber",
+  "family": "Trades",
+  "note": "Plomberie",
+  "first": false,
+  "rows": [
+    "........................",
+    ".......mmmmmmmmmm.......",
+    "......maaaaaaaaaam......",
+    "......marrrrrrrrrm......",
+    ".......mmmmDDmmmm.......",
+    "...........DD...........",
+    "NNNN....DDDDDDDD........",
+    "NTTN....DWWWWWWD........",
+    "NTDNDDDDDDDDDDDDDD......",
+    "NTDNSSSSSSSSSSSSSSDDD...",
+    "NTDNTTTTTTTTTTTTTTSSSD..",
+    "NTDNTTTTTTTTTTTTTTTTTD..",
+    "NTDNTTTTTTTTTTTTTTTTTD..",
+    "NTDNTTTTTTTTTTTTTDDDDDD.",
+    "NTDNDDDDDDDDDSTTTDWWWWD.",
+    "NTDN.........DSTTDWSSSD.",
+    "NNNN.........DSTTDWSSSD.",
+    "..............DDDDDDDDD.",
+    ".................D......",
+    "...................44...",
+    "...................44...",
+    "..................4114..",
+    ".................41224..",
+    "..................444..."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Anvil",
+  "family": "The forge",
+  "note": "La marque",
+  "first": true,
+  "rows": [
+    "........................",
+    ".aaaaaaaaaaaaaaaaaaaaaa.",
+    ".rayyyyyyyyyyyyyyyyaar..",
+    ".raooooooooooooooooor...",
+    ".raorrrrrrrrrrroooor....",
+    ".raooooooooooooooor.....",
+    ".rrraoooooooooooor......",
+    "....raoooooooooor.......",
+    ".....raoooooooor........",
+    "......raoooooor.........",
+    "......raooooor..........",
+    "......raoooor...........",
+    "......raoooor...........",
+    "......raoooor...........",
+    "......raoooor...........",
+    ".....raoooooar..........",
+    "....raoooooooar.........",
+    "..rraoooooooooarr.......",
+    ".raaaaaaaaaaaaaaaaaarrr.",
+    ".raooooooooooooooaaaaar.",
+    ".raomoooooooooooooomoor.",
+    ".rmmmmmmmmmmmmmmmmmmmmr.",
+    ".mmmmmmmmmmmmmmmmmmmmmm.",
+    "........................"
+  ]
+}
